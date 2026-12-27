@@ -13,5 +13,14 @@ export const metadata: Metadata = {
  description: "A Gyáli Tulipán Óvoda honlapja: hírek, étkezési díjak, nyomtatványok és elérhetőségek. 2360 Gyál, Tulipán utca 23.",
 };
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
- return <html lang="hu"><body>{children}</body></html>;
+ return (
+  <html lang="hu">
+   <head>
+    {/* Hungarian needs both files: ő and ű are in latin-ext. */}
+    <link rel="preload" href="/fonts/epunda-sans-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+    <link rel="preload" href="/fonts/epunda-sans-latin-ext.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+   </head>
+   <body>{children}</body>
+  </html>
+ );
 }
