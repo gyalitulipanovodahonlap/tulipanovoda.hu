@@ -1,0 +1,17 @@
+import type { Metadata } from "next";
+import "./globals.css";
+export const metadata: Metadata = {
+ icons: {
+  icon: [
+   { url: "/favicon.ico", sizes: "16x16 32x32 48x48", type: "image/x-icon" },
+   { url: "/favicon-32x32.png", sizes: "32x32", type: "image/png" },
+   { url: "/icon-192.png", sizes: "192x192", type: "image/png" },
+  ],
+  apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+ },
+ title: "Gyáli Tulipán Óvoda",
+ description: "A Gyáli Tulipán Óvoda honlapja: hírek, étkezési díjak, nyomtatványok és elérhetőségek. 2360 Gyál, Tulipán utca 23.",
+};
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+ return <html lang="hu"><body>{children}</body></html>;
+}

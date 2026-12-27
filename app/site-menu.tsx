@@ -1,0 +1,33 @@
+"use client";
+import { useState, type KeyboardEvent } from "react";
+import { ChevronDown } from "lucide-react";
+import { menu, type MenuItem } from "./menu-links";
+
+// One list for both sizes: a row with dropdowns above 1100px, a "Menü" panel below.
+export default function SiteMenu() {
+  const [open, setOpen] = useState(false);
+  const [submenu, setSubmenu] = useState("");
+  const close = () => { setOpen(false); setSubmenu(""); };
+  const onKeyDown = (event: KeyboardEvent) => { if (event.key === "Escape") close(); };
+
+  return <>
+    <button type="button" className="inline-flex min-h-12 cursor-pointer items-center rounded-xl bg-brand-green px-5 font-bold text-white min-[1101px]:hidden" aria-expanded={open} aria-controls="fomenu" onClick={() => setOpen(!open)}>Menü</button>
+    <nav id="fomenu" aria-label="Főmenü" onKeyDown={onKeyDown} className={`${open ? "block" : "hidden"} w-full min-[1101px]:block min-[1101px]:w-auto`}>
+      <ul className="flex flex-col min-[1101px]:flex-row min-[1101px]:justify-end min-[1101px]:gap-x-[clamp(10px,1.45vw,24px)]">
+        {menu.map((item) => <Item key={item.label} item={item} expanded={submenu === item.label} onToggle={() => setSubmenu(submenu === item.label ? "" : item.label)} onNavigate={close} />)}
+      </ul>
+    </nav>
+  </>;
+}
+
+function Item({ item, expanded, onToggle, onNavigate }: { item: MenuItem; expanded: boolean; onToggle: () => void; onNavigate: () => void }) {
+  return <li className="group relative flex flex-wrap items-center justify-between border-t border-mint min-[1101px]:flex-nowrap min-[1101px]:border-0">
+    <a href={item.href} onClick={onNavigate} className="flex min-h-12 flex-1 items-center text-lg leading-[1.3] font-bold text-brand-green hover:underline min-[1101px]:min-h-11 min-[1101px]:text-[15px]">{item.label}</a>
+    {item.children && <>
+      <button type="button" className="grid size-12 cursor-pointer place-items-center text-brand-green min-[1101px]:h-11 min-[1101px]:w-7" aria-label={`${item.label} almenü`} aria-expanded={expanded} onClick={onToggle}><ChevronDown className="size-[18px]" strokeWidth={3} aria-hidden="true" /></button>
+      <ul className={`${expanded ? "block" : "hidden"} mb-2.5 w-full rounded-[14px] bg-brand-yellow py-2 min-[1101px]:absolute min-[1101px]:top-full min-[1101px]:-left-4 min-[1101px]:z-10 min-[1101px]:mb-0 min-[1101px]:w-[290px] min-[1101px]:rounded-t-none min-[1101px]:group-focus-within:block min-[1101px]:group-hover:block`}>
+        {item.children.map((link) => <li key={link.href}><a href={link.href} onClick={onNavigate} className="flex min-h-12 items-center px-4 py-1.5 text-lg leading-[1.3] font-bold text-[#1f5a0e] hover:bg-white hover:underline min-[1101px]:min-h-11 min-[1101px]:text-[15px]">{link.label}</a></li>)}
+      </ul>
+    </>}
+  </li>;
+}
