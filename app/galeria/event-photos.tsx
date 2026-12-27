@@ -1,6 +1,8 @@
 "use client";
 import { useRef, useState, type KeyboardEvent } from "react";
-import { ChevronLeft, ChevronRight, X } from "lucide-react";
+import ChevronLeft from "lucide-react/icons/chevron-left";
+import ChevronRight from "lucide-react/icons/chevron-right";
+import X from "lucide-react/icons/x";
 import type { GalleryPhoto } from "../gallery-data";
 
 const control = "grid size-12 shrink-0 cursor-pointer place-items-center rounded-full bg-white text-brand-green focus-visible:outline-white";

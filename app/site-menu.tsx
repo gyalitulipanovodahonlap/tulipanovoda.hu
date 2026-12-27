@@ -1,6 +1,6 @@
 "use client";
 import { useState, type KeyboardEvent } from "react";
-import { ChevronDown } from "lucide-react";
+import ChevronDown from "lucide-react/icons/chevron-down";
 import { menu, type MenuItem } from "./menu-links";
 
 // One list for both sizes: a row with dropdowns above 1100px, a "Menü" panel below.
