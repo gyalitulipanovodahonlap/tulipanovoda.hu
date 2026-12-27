@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { awards } from "../home-data";
 import { ArticlePage, pageMetadata } from "../page-contents";
 
@@ -22,7 +23,7 @@ export default function Page() {
     <div className="my-6 flex flex-wrap items-center gap-8">
       {greenAwards.map(([image]) => <img key={image} src={`/images/cimek/${image}.png`} alt="" className="block h-[130px] w-auto" />)}
     </div>
-    <p>Az összes címünket a <a href="/megszerzett-cimeink/">Megszerzett címeink</a> oldalon találja.</p>
+    <p>Az összes címünket a <Link href="/megszerzett-cimeink/">Megszerzett címeink</Link> oldalon találja.</p>
     <h2>Komposztálás és veteményeskert</h2>
     <p>Zöld Óvodaként korábban vállaltuk, hogy az udvarunkon komposztálót és veteményeskertet hozunk létre. Óvodapedagógusaink előadásokat tartottak a komposztálásról és az óvodakertről, hogy segítsék a tervezést.</p>
     <h2>Zöld programjaink az évben</h2>

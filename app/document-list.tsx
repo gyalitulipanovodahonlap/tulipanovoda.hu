@@ -1,5 +1,6 @@
 import { linkType, type SiteDocument } from "./documents-data";
 import { contact } from "./home-data";
+import SiteLink from "./site-link";
 
 const row = "flex items-center justify-between gap-4 border-t-2 border-ink py-[18px]";
 
@@ -10,10 +11,10 @@ export default function DocumentList({ items }: { items: SiteDocument[] }) {
     <div className="border-b-2 border-ink">
       {items.map((link) => link.missing
         ? <div key={link.href} className={row}><DocumentName {...link} /></div>
-        : <a key={link.href} href={link.href} className={`group ${row}`}>
+        : <SiteLink key={link.href} href={link.href} className={`group ${row}`}>
           <DocumentName {...link} />
           <span className="flex-none rounded-lg bg-ink px-3 py-1.5 text-sm font-bold text-white">{linkType(link.href)}</span>
-        </a>)}
+        </SiteLink>)}
     </div>
     {items.some((link) => link.missing) && <p className="mt-6 max-w-[760px] text-lg [&_a]:font-bold [&_a]:wrap-anywhere [&_a]:text-brand-green [&_a]:underline">
       Amelyik dokumentum itt még nem nyitható meg, azt jelenleg az óvodától lehet elkérni: telefonon a <a href={contact.phoneHref}>{contact.phone}</a> számon, vagy e-mailben ({office}: <a href={`mailto:${email}`}>{email}</a>).

@@ -31,7 +31,12 @@ export const workGroupDocuments: SiteDocument[] = [
 // Az Ebéd oldal tetején látszik. Díjváltozáskor a fenti etkezesiDij bejegyzéssel együtt kell átírni.
 export const mealFeeNote = "Az óvodai étkezés (tízórai, ebéd, uzsonna) díja 2026. január 1-től bruttó 880 Ft naponta, Gyál Város Önkormányzata 14/2025. (XI. 4.) rendelete szerint.";
 
+/** Files are served from the old WordPress upload folder; everything else is a page of the site. */
+export function isFile(href: string) {
+  return href.startsWith("/wp-content/");
+}
+
 /** "PDF", "DOCX"… for a file, "Oldal" for a page of the site. */
 export function linkType(href: string) {
-  return href.startsWith("/wp-content/") ? href.split(".").pop()!.toUpperCase() : "Oldal";
+  return isFile(href) ? href.split(".").pop()!.toUpperCase() : "Oldal";
 }

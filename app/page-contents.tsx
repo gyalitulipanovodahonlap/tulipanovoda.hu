@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import ContentPage, { articleStyles } from "./content-page";
 
-/** Browser title and description for an inner page. */
+/** Browser title and description for an inner page. The layout's title template adds the kindergarten's name. */
 export function pageMetadata(title: string, description: string): Metadata {
-  return { title: `${title} – Gyáli Tulipán Óvoda`, description };
+  return { title, description };
 }
 
 /** Inner page made of plain text sections. */

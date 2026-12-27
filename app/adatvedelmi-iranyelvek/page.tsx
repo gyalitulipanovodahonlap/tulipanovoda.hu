@@ -1,8 +1,8 @@
-import type { Metadata } from "next";
 import ContentPage, { articleStyles } from "../content-page";
 import { contact } from "../home-data";
+import { pageMetadata } from "../page-contents";
 
-export const metadata: Metadata = { title: "Adatvédelmi irányelvek – Gyáli Tulipán Óvoda", description: "Milyen adatokat kezel a Gyáli Tulipán Óvoda honlapja." };
+export const metadata = pageMetadata("Adatvédelmi irányelvek", "Milyen adatokat kezel a Gyáli Tulipán Óvoda honlapja.");
 
 // TERVEZET: közzététel előtt az óvodának ellenőriznie és jóváhagynia kell. Lásd README.md.
 export default function Privacy() {
