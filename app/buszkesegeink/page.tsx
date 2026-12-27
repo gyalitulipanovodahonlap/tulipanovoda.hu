@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { ArticlePage, pageMetadata } from "../page-contents";
 
 export const metadata = pageMetadata("Büszkeségeink", "A Gyáli Tulipán Óvoda csapatainak és gyerekeinek verseny- és pályázati eredményei 2010 és 2015 között.");
@@ -41,7 +42,7 @@ const years: { year: number; results: string[] }[] = [
 
 export default function Page() {
   return <ArticlePage title="Büszkeségeink">
-    <p>Ezen az oldalon a 2010 és 2015 közötti verseny- és pályázati eredményeinket gyűjtöttük össze. Az óvoda címeit a <a href="/megszerzett-cimeink/">Megszerzett címeink</a> oldalon találja.</p>
+    <p>Ezen az oldalon a 2010 és 2015 közötti verseny- és pályázati eredményeinket gyűjtöttük össze. Az óvoda címeit a <Link href="/megszerzett-cimeink/">Megszerzett címeink</Link> oldalon találja.</p>
     {years.map(({ year, results }) => <section key={year} className="mt-10">
       <h2>{year}</h2>
       <ul>{results.map((result) => <li key={result}>{result}</li>)}</ul>

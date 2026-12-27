@@ -1,6 +1,10 @@
 import type { Metadata } from "next";
+import { SITE_URL } from "../lib/site-url";
+import SiteFooter from "./site-footer";
+import SiteHeader from "./site-header";
 import "./globals.css";
 export const metadata: Metadata = {
+ metadataBase: new URL(SITE_URL),
  icons: {
   icon: [
    { url: "/favicon.ico", sizes: "16x16 32x32 48x48", type: "image/x-icon" },
@@ -9,8 +13,14 @@ export const metadata: Metadata = {
   ],
   apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
  },
- title: "Gyáli Tulipán Óvoda",
+ title: { default: "Gyáli Tulipán Óvoda", template: "%s – Gyáli Tulipán Óvoda" },
  description: "A Gyáli Tulipán Óvoda honlapja: hírek, étkezési díjak, nyomtatványok és elérhetőségek. 2360 Gyál, Tulipán utca 23.",
+ openGraph: {
+  type: "website",
+  locale: "hu_HU",
+  siteName: "Gyáli Tulipán Óvoda",
+  images: [{ url: "/images/fobejarat.jpg", width: 1200, height: 730, alt: "A Tulipán Óvoda főbejárata" }],
+ },
 };
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
  return (
@@ -20,7 +30,11 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     <link rel="preload" href="/fonts/epunda-sans-latin.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
     <link rel="preload" href="/fonts/epunda-sans-latin-ext.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
    </head>
-   <body>{children}</body>
+   <body>
+    <SiteHeader />
+    {children}
+    <SiteFooter />
+   </body>
   </html>
  );
 }

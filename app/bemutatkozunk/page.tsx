@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { ArticlePage, pageMetadata } from "../page-contents";
 
 export const metadata = pageMetadata("Bemutatkozunk", "A Gyáli Tulipán Óvoda bemutatkozása: története, épülete, szakemberei, nevelési programja és rendezvényei.");
@@ -48,7 +49,7 @@ export default function Page() {
     <h2>Nyitvatartás és szünetek</h2>
     <p>Az óvoda 6 és 18 óra között tart nyitva. Évente öt nevelés nélküli munkanapot tartunk, ezek dátumát az éves munkaterv tartalmazza.</p>
     <h2>Térítésmentes foglalkozások</h2>
-    <p>A foglalkozásokat a <a href="/szolgaltatasaink/">Szolgáltatásaink</a> oldalon mutatjuk be.</p>
+    <p>A foglalkozásokat a <Link href="/szolgaltatasaink/">Szolgáltatásaink</Link> oldalon mutatjuk be.</p>
     <h2>Rendezvényeink, programjaink</h2>
     <ul className="gap-x-10 min-[801px]:columns-2">{events.map((event) => <li key={event} className="break-inside-avoid">{event}</li>)}</ul>
   </ArticlePage>;
