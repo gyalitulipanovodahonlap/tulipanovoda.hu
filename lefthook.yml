@@ -1,0 +1,20 @@
+pre-push:
+  parallel: true
+  jobs:
+    - name: lint frontend
+      run: npm run lint
+    - name: build frontend
+      run: npm run build
+
+# Prettier runs first: the lint step also checks formatting.
+pre-commit:
+  piped: true
+  jobs:
+    - name: prettier
+      glob: "*.{js,mjs,ts,jsx,tsx,json,css,md}"
+      run: npx prettier --write {staged_files}
+      stage_fixed: true
+
+    - name: lint frontend
+      glob: "*.{js,mjs,ts,jsx,tsx}"
+      run: npx oxlint --deny-warnings {staged_files}

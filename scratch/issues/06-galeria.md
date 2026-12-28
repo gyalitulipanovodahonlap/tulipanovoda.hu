@@ -63,7 +63,7 @@ Amíg ez nincs meg, a képek nem kerülhetnek ki. A felület addig is elkészít
 
 - [ ] Az óvodával kiválasztani, mely események és képek kerüljenek át. Javaslat: eseményenként 6–12 jó kép, nem mind a 1301.
 - [ ] A kiválasztott képeket teljes méretben beszerezni az óvodától vagy a régi tárhelyről.
-- [x] Saját adatfájl készül (például `app/gallery-data.ts`): esemény címe, dátuma, képek és alternatív szövegek.
+- [x] Saját adatfájl készül (például `data/gallery-data.ts`): esemény címe, dátuma, képek és alternatív szövegek.
 - [x] Az oldal eseményenként csoportosít, címsorral és dátummal. Egységes dátumforma kell, a forrásban vegyes („2026 június”, „2026. január”, „2025. 12. 16”).
 - [x] Rácsban bélyegkép látszik, kattintásra nagy kép nyílik. A nagyító billentyűzettel kezelhető, Esc bezárja.
 - [x] A képek lustán töltődnek, és van megadott méretük, hogy ne ugorjon az oldal.
@@ -87,7 +87,7 @@ Amíg ez nincs meg, a képek nem kerülhetnek ki. A felület addig is elkészít
 ### Kész
 
 - Mind a 31 esemény látható szöveges listában, hónapok szerint, a forrás sorrendjében. A „hamarosan” szöveg és a színes képhelyek lekerültek. Az oldal megírja, hogy a fényképek még nincsenek fent.
-- Az események az `app/gallery-data.ts` fájlban vannak, egységes dátummal és javított címekkel. A fájl eleje leírja, hogyan lehet képet felvenni vagy levenni.
+- Az események a `data/gallery-data.ts` fájlban vannak, egységes dátummal és javított címekkel. A fájl eleje leírja, hogyan lehet képet felvenni vagy levenni.
 - Elkészült a bélyegképrács és a nagyító (`app/galeria/event-photos.tsx`): gombokkal és nyílbillentyűkkel lapozható, Esc vagy a Bezárás gomb zárja be, utána a fókusz visszakerül a képre. Csak annál az eseménynél jelenik meg, amelyhez van kép.
 - A rácsot és a nagyítót háromszor felvett próbaképpel (főbejárat) ellenőriztük 390 és 1280 px szélességben, majd a próbabejegyzést töröltük.
 - Az útvonal felkerült az oldaltérképre, az ellenőrzőlista, a forráslista és a README frissült. A típusellenőrzés és a build hibátlan.

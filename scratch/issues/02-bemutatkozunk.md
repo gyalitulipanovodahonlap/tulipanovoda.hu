@@ -70,4 +70,4 @@ A két évszám (2006 és 2025) a mentésben számozott lista kezdőértéke, ez
 - **A vezetőség nevei nem kerültek ki.** Ehhez az óvoda döntése kell.
 - **Az óvoda még nem erősítette meg az adatokat:** 175, 264 és 308 férőhely, a 2025-ös csoport, a 6–18 órás nyitvatartás és az évi 5 nevelés nélküli munkanap.
 - **A „11 csoport” nem szerepel az oldalon.** A mentés nem mondja ki, csak következtetés (tíz csoport és az új csoport).
-- **A főoldal és ez az oldal között eltérés lehet:** a munka kezdetén a főoldal (`app/home-data.ts`) még 264 férőhelyet és 10 csoportot írt. Ennek javítása a 01. issue része.
+- **A főoldal és ez az oldal között eltérés lehet:** a munka kezdetén a főoldal (`data/home-data.ts`) még 264 férőhelyet és 10 csoportot írt. Ennek javítása a 01. issue része.

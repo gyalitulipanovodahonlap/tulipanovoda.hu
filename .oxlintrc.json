@@ -1,0 +1,33 @@
+{
+    "$schema": "./node_modules/oxlint/configuration_schema.json",
+    "plugins": ["react", "typescript", "import"],
+    "jsPlugins": ["eslint-plugin-unused-imports", "eslint-plugin-prettier"],
+    "ignorePatterns": ["dist", "work", "scratch"],
+    "categories": {
+        "correctness": "off"
+    },
+    "env": {
+        "builtin": true
+    },
+    "rules": {
+        "unused-imports/no-unused-imports": "error",
+        "import/no-duplicates": "error",
+        "prettier/prettier": "error",
+        "no-unused-vars": [
+            "error",
+            {
+                "varsIgnorePattern": "^_",
+                "argsIgnorePattern": "^_"
+            }
+        ],
+        "react/exhaustive-deps": "error",
+        "react/rules-of-hooks": "error",
+        "react/only-export-components": [
+            "warn",
+            {
+                "allowConstantExport": true,
+                "allowExportNames": ["metadata", "generateMetadata", "viewport", "generateViewport", "buttonVariants"]
+            }
+        ]
+    }
+}

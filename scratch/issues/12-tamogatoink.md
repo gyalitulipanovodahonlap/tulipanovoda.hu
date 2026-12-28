@@ -42,7 +42,7 @@ Az oldalon rövid, nevek nélküli köszönet és a „Hogyan segíthet Ön is?�
 
 - Az oldal nevek nélkül köszöni meg a korábbi segítséget, és felsorolja, miket kapott az óvoda: játékokat, gyümölcsöt az őszi Tulipán napra, mesekönyveket, akváriumokat, madáretetőt, fából készült bútort és irattartókat, mozgásfejlesztő eszközöket.
 - A „Hogyan segíthet Ön is?” rész az 1%-os felajánlás adatait és a titkárság elérhetőségét tartalmazza.
-- Az alapítvány neve és adószáma egy helyen, az `app/home-data.ts` fájl `foundation` adatában van. Innen veszi a főoldal, a hír (`app/news-data.ts`) és ez az oldal is. A főoldali rész és a hír szövege nem változott.
+- Az alapítvány neve és adószáma egy helyen, a `data/home-data.ts` fájl `foundation` adatában van. Innen veszi a főoldal, a hír (`data/news-data.ts`) és ez az oldal is. A főoldali rész és a hír szövege nem változott.
 - Az útvonal felkerült az oldaltérképre, az ellenőrzőlista és a forráslista frissült.
 - A típusellenőrzés és a build hibátlan. Az oldalt és a főoldal 1%-os részét 390 és 1280 px szélességben megnéztük.
 

@@ -2,7 +2,7 @@
 
 - **Útvonal:** `/havi-hireink/`
 - **Kód:** [app/havi-hireink/page.tsx](../../app/havi-hireink/page.tsx)
-- **Állapot:** A lista elkészült, a kilenc PDF-re, a hozzájárulásokra és az óvoda válaszaira vár
+- **Állapot:** A lista és kilenc PDF kész, a 2026. januári számra és az óvoda válaszaira vár
 - **Forrás:** `/Users/viktor/Downloads/tulipanovi/Havi Híreink _ Tulipán Óvoda.html`
 
 ## Kiinduló állapot
@@ -32,7 +32,7 @@ Vigyázat: a régi oldalon két PDF-link rossz helyre csúszott. A decemberi a n
 
 - [ ] A kilenc PDF bekerül a `public/wp-content/uploads/` mappába, változatlan néven.
 - [ ] A januári számhoz PDF-et kérünk az óvodától, vagy a három teljes méretű oldalképet.
-- [ ] Külön adatfájl készül (például `app/newsletter-data.ts`): hónap, csoport, PDF, borítókép. Új lapszám egyetlen bejegyzéssel felvehető, a lista elejére.
+- [ ] Külön adatfájl készül (például `data/newsletter-data.ts`): hónap, csoport, PDF, borítókép. Új lapszám egyetlen bejegyzéssel felvehető, a lista elejére.
 - [ ] Az oldalon lapszámonként egy kártya van: borítókép, hónap, csoport neve és „Megnyitás (PDF)” link.
 - [x] A legfrissebb szám van elöl.
 - [ ] A borítókép alternatív szövege például: „Tulipán Hírmondó, 2026. június, Méhecske csoport”.
@@ -58,7 +58,7 @@ Vigyázat: a régi oldalon két PDF-link rossz helyre csúszott. A decemberi a n
 
 ### Kész
 
-- Az oldalon rövid bevezető és mind a tíz lapszám látszik (hónap és csoport), a legfrissebb elöl. A lista az [app/newsletter-data.ts](../../app/newsletter-data.ts) fájlban van, új lapszám egy sorral felvehető.
+- Az oldalon rövid bevezető és mind a tíz lapszám látszik (hónap és csoport), a legfrissebb elöl. A lista a [data/newsletter-data.ts](../../data/newsletter-data.ts) fájlban van, új lapszám egy sorral felvehető.
 - A hónapok és a PDF-ek párosítását a mentett oldal linkjeivel összevetettük. A csoportok nevét kilenc lapszámnál a borító is igazolja; az októberi borító kivágatán nem látszik csoportnév, ott a fájlnévből tudjuk, hogy a Virág csoporté.
 - Amelyik lapszám nem nyitható meg, annak a sora nem link. A lista alatt egy mondat jelzi, hogy az óvodától lehet elkérni.
 - A januári számnak nincs ismert PDF-címe, ezért az adatfájlban sincs neki kitalált útvonal.
@@ -70,7 +70,7 @@ Vigyázat: a régi oldalon két PDF-link rossz helyre csúszott. A decemberi a n
 
 1. Előbb az óvoda megerősíti, hogy a képekhez és a nevekhez van hozzájárulás.
 2. A PDF a `public/wp-content/uploads/` mappába kerül, a fenti táblázatban szereplő útvonalon és néven.
-3. Az [app/newsletter-data.ts](../../app/newsletter-data.ts) fájlban a lapszám sorából törölni kell ezt: `, missing: true`. A januári számnál ehelyett a `pdf` útvonalat kell megadni.
+3. A [data/newsletter-data.ts](../../data/newsletter-data.ts) fájlban a lapszám sorából törölni kell ezt: `, missing: true`. A januári számnál ehelyett a `pdf` útvonalat kell megadni.
 
 ### Nincs kész
 
@@ -79,3 +79,9 @@ Vigyázat: a régi oldalon két PDF-link rossz helyre csúszott. A decemberi a n
 - **Hozzájárulás:** a lapszámokban gyerekek felismerhető fényképei és munkatársak nevei vannak. Az áprilisi szám különösen érzékeny: autizmusról és a Pillangó csoportról szól, gyerekek fényképeivel. Hozzájárulás nélkül a PDF-eket akkor sem szabad kitenni, ha megérkeznek.
 - **Borítóképek, kártyák és alternatív szöveg:** nem készültek el. Csak kis, vágott bélyegképek vannak, a rajzok jogai pedig nem ismertek. Kártyák helyett a közös dokumentumlistát használjuk, ezért az adatfájlban sincs borítókép.
 - **Újabb lapszámok:** nem tudjuk, megjelent-e szám 2026 szeptembere óta.
+
+## PDF-megjelenítő (2026-12-28)
+
+- Az oldalon lista helyett egyetlen beágyazott megjelenítő van ([EmbedPDF](https://www.embedpdf.com/docs/viewer/react/quick-start)), felette a hónap választható ki. Elsőként a legfrissebb, PDF-fel rendelkező szám látszik.
+- Kód: [components/newsletter-viewer/](../../components/newsletter-viewer/). A megjelenítő csak olvasásra való; magyar feliratai a `viewer-strings.ts` fájlban vannak.
+- A 2026. januári szám a választóban látszik, de PDF nélkül nem választható.

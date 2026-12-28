@@ -12,9 +12,9 @@ Az oldalon a `ComingSoon` szöveg látható: „A betölthető állások listáj
 ## Teendők
 
 - [ ] Az óvoda megerősíti, van-e most betölthető állás.
-- [x] Ha **nincs**, a `ComingSoon` helyére állandó szöveg kerül. Javaslat: „Jelenleg nincs meghirdetett állásunk. Ha szívesen dolgozna nálunk, érdeklődjön a titkárságon.” A telefonszám és az e-mail az [app/home-data.ts](../../app/home-data.ts) `contact` adataiból jön.
+- [x] Ha **nincs**, a `ComingSoon` helyére állandó szöveg kerül. Javaslat: „Jelenleg nincs meghirdetett állásunk. Ha szívesen dolgozna nálunk, érdeklődjön a titkárságon.” A telefonszám és az e-mail a [data/home-data.ts](../../data/home-data.ts) `contact` adataiból jön.
 - [x] Ha **van**, minden álláshoz megjelenik: munkakör, munkaidő, feltételek, jelentkezési határidő, a jelentkezés módja és a kapcsolattartó.
-- [x] Az állások egyszerű listából jönnek (például `app/jobs-data.ts`, a `news-data.ts` mintájára). Üres listánál automatikusan a „nincs meghirdetett állás” szöveg látszik.
+- [x] Az állások egyszerű listából jönnek (például `data/jobs-data.ts`, a `news-data.ts` mintájára). Üres listánál automatikusan a „nincs meghirdetett állás” szöveg látszik.
 - [ ] Ha önéletrajzot kérnek e-mailben, az adatvédelmi oldal (18. issue) kitér a jelentkezők adataira.
 
 ## Kész, ha
@@ -32,8 +32,8 @@ Az oldalon a `ComingSoon` szöveg látható: „A betölthető állások listáj
 
 ### Kész
 
-- Az oldal azt írja, hogy jelenleg nincs meghirdetett állás a honlapon, és az érdeklődőket a titkársághoz irányítja. A telefonszám és az e-mail-cím az `app/home-data.ts` fájlból jön. Későbbi tartalmat nem ígér.
-- Az állások listája az `app/jobs-data.ts` fájlban van, most üres. A fájl elején leírás segít új állást felvenni.
+- Az oldal azt írja, hogy jelenleg nincs meghirdetett állás a honlapon, és az érdeklődőket a titkársághoz irányítja. A telefonszám és az e-mail-cím a `data/home-data.ts` fájlból jön. Későbbi tartalmat nem ígér.
+- Az állások listája a `data/jobs-data.ts` fájlban van, most üres. A fájl elején leírás segít új állást felvenni.
 - Ha van állás a listában, megjelenik a munkakör, a munkaidő, a feltételek, a határidő, a jelentkezés módja és a kapcsolattartó. Ezt egy ideiglenes próbabejegyzéssel ellenőriztük, majd a bejegyzést töröltük.
 - Az útvonal felkerült az oldaltérképre; a README, az ellenőrzőlista és a forráslista frissült.
 - A típusellenőrzés és a build hibátlan. Az oldalt üres listával és egy próbaállással is megnéztük 390 és 1280 px szélességben.
@@ -42,4 +42,4 @@ Az oldalon a `ComingSoon` szöveg látható: „A betölthető állások listáj
 
 - **Az óvoda megerősítése:** a mentett régi oldal üres volt, de ettől még lehet betölthető állás. Az óvodának kell megerősítenie, hogy most nincs.
 - **Önéletrajz e-mailben:** az oldal nem kér önéletrajzot, mert az adatvédelmi oldal még nem tér ki a jelentkezők adataira. Előbb a [18. issue](18-adatvedelmi-iranyelvek.md) „Állásjelentkezés” pontját kell lezárni.
-- **Lejárt állások:** a határidő után az állás nem tűnik el magától, az `app/jobs-data.ts` fájlból kell törölni.
+- **Lejárt állások:** a határidő után az állás nem tűnik el magától, a `data/jobs-data.ts` fájlból kell törölni.

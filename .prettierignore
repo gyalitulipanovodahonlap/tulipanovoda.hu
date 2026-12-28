@@ -1,0 +1,19 @@
+# Ignore everything
+/*
+
+# Except these files & folders
+!/app
+!/components
+!/data
+!/lib
+!/*.ts
+!/postcss.config.mjs
+!/package.json
+!/tsconfig.json
+!/components.json
+!/.prettierrc
+!/.oxlintrc.json
+!/README.md
+
+# Generated
+/next-env.d.ts
