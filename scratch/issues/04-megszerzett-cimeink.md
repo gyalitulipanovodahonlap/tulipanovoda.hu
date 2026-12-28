@@ -18,7 +18,7 @@ A mostani címek: Örökös Zöld Óvoda, Madárbarát Óvoda, Gondolkodj Egész
 - [ ] Ha rendelkezésre áll, minden címhez bekerül az elnyerés éve és egy mondat arról, mit jelent.
 - [x] Ha nincs plusz szöveg, a jelvények és a lista ne ismételjék ugyanazt: a képernyőolvasó most kétszer olvassa fel a neveket.
 
-Az adatok az [app/home-data.ts](../../app/home-data.ts) `awards` listájában vannak, ezt a főoldal is használja.
+Az adatok a [data/home-data.ts](../../data/home-data.ts) `awards` listájában vannak, ezt a főoldal is használja.
 
 ## Kész, ha
 

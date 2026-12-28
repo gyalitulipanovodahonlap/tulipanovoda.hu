@@ -1,6 +1,6 @@
 import Link from "next/link";
-import SiteLink from "./site-link";
-import { news } from "./news-data";
+import SiteLink from "@/components/ui/site-link";
+import { news } from "@/data/news-data";
 
 export default function NewsFeed() {
   return <div className="mx-auto flex h-[440px] w-full max-w-[680px] flex-none flex-col overflow-hidden rounded-[20px] bg-white text-left min-[1101px]:h-auto min-[1101px]:min-h-0 min-[1101px]:max-w-none min-[1101px]:flex-1">

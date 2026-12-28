@@ -1,5 +1,6 @@
-import { contact } from "../home-data";
-import { ArticlePage, pageMetadata } from "../page-contents";
+import { contact } from "@/data/home-data";
+import ArticlePage from "@/components/content-page/article-page";
+import { pageMetadata } from "@/lib/page-metadata";
 
 export const metadata = pageMetadata("Írásaink, rólunk írták", "Miről szólnak a Gyáli Tulipán Óvoda korábbi írásai? Rövid összefoglalók a beszoktatásról, a gyerekek kívánságairól és az óvodáról szóló újságcikkekről.");
 
@@ -7,7 +8,7 @@ const [, officeEmail] = contact.emails[0];
 
 // Summaries only: the full texts need permission, see scratch/issues/10-irasaink-rolunk-irtak.md.
 export default function Page() {
-  return <ArticlePage title="Írásaink, rólunk írták">
+  return <ArticlePage>
     <p>A régi honlapunkon több írás is megjelent az óvodai életről és a gyereknevelésről. Itt röviden összefoglaljuk, miről szólnak.</p>
     <h2>Beszoktatás a Halacska csoportban</h2>
     <p>Az írás egy hároméves gyerekekkel induló kiscsoport első heteiről szól. Leírja, hogyan segítette a kezdést a szeptember előtti családlátogatás, a szülőkkel való beszélgetés, a bábozás és a gyurmázás. Azt is bemutatja, hogy nem minden gyereknek ugyanaz segít: van, akinek jó, ha eleinte vele marad az anyukája, másnak könnyebb nélküle.</p>

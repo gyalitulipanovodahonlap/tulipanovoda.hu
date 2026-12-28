@@ -13,7 +13,7 @@ Az oldal kész, de elavult vagy ellenőrizetlen adatok, hiányzó dokumentumok �
 
 ### Számok
 
-A [app/home-data.ts](../../app/home-data.ts) `facts` listája a 2019-es mentésből származik. A mostani Bemutatkozunk mentés ettől eltér:
+A [data/home-data.ts](../../data/home-data.ts) `facts` listája a 2019-es mentésből származik. A mostani Bemutatkozunk mentés ettől eltér:
 
 | Adat | Az új oldalon | A mostani mentésben |
 | --- | --- | --- |
@@ -25,7 +25,7 @@ A [app/home-data.ts](../../app/home-data.ts) `facts` listája a 2019-es mentésb
 - [ ] Az óvoda megerősíti a 11 csoportot és a 308 férőhelyet.
 - [x] A `facts` és a Bemutatkozunk oldal (02. issue) ugyanazt a számot mutatja.
 
-### Friss hírek ([app/news-data.ts](../../app/news-data.ts))
+### Friss hírek ([data/news-data.ts](../../data/news-data.ts))
 
 - [x] Az „Áramszünet december 2-án” hír lejárt (ma 2026-12-24): törölni kell, vagy friss hírre cserélni.
 - [ ] Az „Új étkezési díjak” hír 2026. január 1-jére szól. Meg kell kérdezni, változik-e a díj 2027. január 1-től.

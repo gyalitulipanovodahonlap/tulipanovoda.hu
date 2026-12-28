@@ -2,7 +2,7 @@
 
 - **Útvonal:** `/munkakozossegeink/`
 - **Kód:** [app/munkakozossegeink/page.tsx](../../app/munkakozossegeink/page.tsx)
-- **Állapot:** Az oldal elkészült, a PDF-re és az óvoda válaszaira vár
+- **Állapot:** Az oldal és a PDF kész, az óvoda válaszaira vár
 - **Forrás:** `/Users/viktor/Downloads/tulipanovi/Munkaközösségeink _ Tulipán Óvoda.html`
 
 ## Kiinduló állapot
@@ -16,7 +16,7 @@ A PDF nincs meg a letöltött mappában.
 ## Teendők
 
 - [ ] A PDF bekerül a `public/` mappába, a fenti néven.
-- [x] Bejegyzés készül az [app/documents-data.ts](../../app/documents-data.ts) fájlban, az oldal pedig `DocumentList` elemet mutat.
+- [x] Bejegyzés készül a [data/documents-data.ts](../../data/documents-data.ts) fájlban, az oldal pedig `DocumentList` elemet mutat.
 - [ ] Ha az óvoda ad hozzá szöveget, a PDF fölé 2–3 mondatos bemutatás kerül: mivel foglalkozik a munkaközösség, és ki vezeti.
 
 ## Kérdések az óvodához
@@ -43,7 +43,7 @@ A PDF nincs meg a letöltött mappában.
 
 - A `ComingSoon` szöveg helyén rövid bemutatás van a Segítő Munkaközösségről: kik alkotják, és miben segítenek. Forrása az óvoda 2023-as gyermekvédelmi tájékoztatója. Nevek nem szerepelnek.
 - Alatta külön részben látszik a „Fejlesztést elősegítő Munkaközösség” dokumentum címe, link nélkül, és az, hogy az óvodától kérhető. Az oldal nem állítja, hogy a két munkaközösség ugyanaz.
-- A bejegyzés az [app/documents-data.ts](../../app/documents-data.ts) `workGroupDocuments` tömbje. Ha a PDF a `public/wp-content/uploads/2023/12/Fejlesztest-elosegito-Munkakozosseg.pdf` helyre került, a sorából csak ezt kell törölni: `, missing: true`.
+- A bejegyzés a [data/documents-data.ts](../../data/documents-data.ts) `workGroupDocuments` tömbje. Ha a PDF a `public/wp-content/uploads/2023/12/Fejlesztest-elosegito-Munkakozosseg.pdf` helyre került, a sorából csak ezt kell törölni: `, missing: true`.
 - Az oldal felkerült a sitemapre.
 - A `npx tsc --noEmit` és az `npm run build` hiba nélkül lefutott. Az oldalt 390 és 1280 képpont szélességben is megnéztük.
 

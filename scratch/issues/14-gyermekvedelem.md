@@ -43,7 +43,7 @@ Az energiaitalokról szóló cikk végén tévedésből egy „2. Fejezet” kez
 ### Kész
 
 - Az oldal leírja a célokat, a segítség módját, a szakembereket, az együttműködő szolgálatokat, a bizalmas kezelést és a jelzést az illetékes szervnek.
-- A szülők a titkárságon keresztül érhetik el az óvodát; a telefonszám és az e-mail-cím az `app/home-data.ts` fájlból jön.
+- A szülők a titkárságon keresztül érhetik el az óvodát; a telefonszám és az e-mail-cím a `data/home-data.ts` fájlból jön.
 - Az útvonal felkerült az oldaltérképre, az ellenőrzőlista és a forráslista frissült.
 - A típusellenőrzés és a build hibátlan, az oldalt 390 és 1280 px szélességben megnéztük.
 

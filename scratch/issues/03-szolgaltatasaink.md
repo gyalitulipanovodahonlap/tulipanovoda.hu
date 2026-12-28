@@ -48,7 +48,7 @@ A képek helye: `/Users/viktor/Downloads/tulipanovi/Szolgáltatásaink _ Tulipá
 - [x] A „nem kell külön fizetniük” mondat csak a térítésmentes szakaszra vonatkozik.
 - [x] A Bozsik Program (ingyenes) és az Ovifoci (térítéses) jól elkülönül. Most „Bozsik ovifoci” néven egy kártyán szerepelnek.
 - [x] Bekerül a pszichológus és a gyógypedagógus.
-- [x] Az új adatok az [app/home-data.ts](../../app/home-data.ts) fájlba kerülnek. Az `ActivityCards` a főoldalon is megjelenik, ezért a térítéses lista külön tömb legyen.
+- [x] Az új adatok a [data/home-data.ts](../../data/home-data.ts) fájlba kerülnek. Az `ActivityCards` a főoldalon is megjelenik, ezért a térítéses lista külön tömb legyen.
 - [x] Megjelenik, melyik nevelési évre érvényes a kínálat.
 - [x] A régi clipart képek nem kerülnek át.
 
@@ -75,7 +75,7 @@ A képek helye: `/Users/viktor/Downloads/tulipanovi/Szolgáltatásaink _ Tulipá
 
 - A három kép tartalmát összevetettük a fenti táblázatokkal, egyeznek.
 - Az oldalon két külön szakasz van: „Térítésmentes szolgáltatásaink” és „Térítéses szolgáltatásaink”, mindkettő valódi szövegként.
-- A térítéses lista külön tömb (`paidActivities`) az `app/home-data.ts` fájlban, ezért a főoldalon nem jelenik meg.
+- A térítéses lista külön tömb (`paidActivities`) a `data/home-data.ts` fájlban, ezért a főoldalon nem jelenik meg.
 - A „Bozsik ovifoci” kártya új neve „Bozsik Program”. Az Ovifoci a térítéses szakaszban van, a Gyáli BKSE nevével.
 - Bekerült a pszichológus, a gyógypedagógia (a fejlesztőpedagógiával közös kártyán, ahogy a képen is) és a néptánc. Ezek a főoldalon is látszanak.
 - Az oldal kiírja, hogy ez a 2025/2026-os kínálat, és hogy az aktuális adatokról a csoportos óvodapedagógusok adnak felvilágosítást.
@@ -85,7 +85,7 @@ A képek helye: `/Users/viktor/Downloads/tulipanovi/Szolgáltatásaink _ Tulipá
 
 ### Nincs kész
 
-- **A 2026/2027-es kínálat hiányzik.** A mentés csak a 2025/2026-osat tartalmazza; az újat az óvodától kell kérni. Utána az évszámot az `app/szolgaltatasaink/page.tsx`, a listákat az `app/home-data.ts` fájlban kell átírni.
+- **A 2026/2027-es kínálat hiányzik.** A mentés csak a 2025/2026-osat tartalmazza; az újat az óvodától kell kérni. Utána az évszámot az `app/szolgaltatasaink/page.tsx`, a listákat a `data/home-data.ts` fájlban kell átírni.
 - **A foglalkozásvezetők nevei nem kerültek ki.** Ehhez az óvoda döntése kell. Csak a két szervezet neve szerepel: Gyáli BKSE, Magyar Úszó Szövetség.
 - **Nincs ár, időpont és jelentkezési mód a térítéses foglalkozásoknál.** A mentésben nincs ilyen adat.
 - **Megerősítésre vár, hogy a harmadik képen szereplő szolgáltatások térítésmentesek.** A képnek nincs címe. A fejlesztőpedagógia, a logopédia és a hittan az új oldalon már eddig is így szerepelt; a pszichológust és a gyógypedagógiát melléjük tettük.

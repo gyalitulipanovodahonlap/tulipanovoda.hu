@@ -1,9 +1,10 @@
-import { ArticlePage, pageMetadata } from "../page-contents";
+import ArticlePage from "@/components/content-page/article-page";
+import { pageMetadata } from "@/lib/page-metadata";
 
 export const metadata = pageMetadata("Egészségsarok", "Hogyan vigyázunk a gyerekek egészségére a Gyáli Tulipán Óvodában? Étkezés, tisztálkodás, levegőzés, pihenés, mozgás és balesetmegelőzés.");
 
 export default function Page() {
-  return <ArticlePage title="Egészségsarok">
+  return <ArticlePage>
     <p>Óvodánkban nagy hangsúlyt fektetünk az egészség megőrzésére és a biztonságos környezetre. Itt azt foglaljuk össze, hogyan jelenik meg ez a gyerekek mindennapjaiban.</p>
     <p><strong>Az oldal tájékoztató jellegű, nem helyettesíti az orvosi tanácsot. Ha a gyermeke beteg, kérje orvos segítségét.</strong></p>
     <h2>Hasznos elérhetőségek</h2>

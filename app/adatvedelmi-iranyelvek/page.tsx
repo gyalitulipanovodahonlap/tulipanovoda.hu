@@ -1,13 +1,13 @@
-import ContentPage, { articleStyles } from "../content-page";
-import { contact } from "../home-data";
-import { pageMetadata } from "../page-contents";
+import ContentPage, { articleStyles } from "@/components/content-page/content-page";
+import { contact } from "@/data/home-data";
+import { pageMetadata } from "@/lib/page-metadata";
 
 export const metadata = pageMetadata("Adatvédelmi irányelvek", "Milyen adatokat kezel a Gyáli Tulipán Óvoda honlapja.");
 
 // TERVEZET: közzététel előtt az óvodának ellenőriznie és jóváhagynia kell. Lásd README.md.
 export default function Privacy() {
   const [, office] = contact.emails[0];
-  return <ContentPage title="Adatvédelmi irányelvek">
+  return <ContentPage>
     <div className={articleStyles}>
       <h2>Ki kezeli az adatokat?</h2>
       <p>A honlapot a Gyáli Tulipán Óvoda működteti (OM azonosító: 200771). Cím: {contact.address} Telefon: <a href={contact.phoneHref}>{contact.phone}</a>. E-mail: <a href={`mailto:${office}`}>{office}</a>.</p>

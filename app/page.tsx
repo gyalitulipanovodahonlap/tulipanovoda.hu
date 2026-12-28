@@ -1,9 +1,10 @@
 import Link from "next/link";
-import NewsFeed from "./news-feed";
-import ContactSection from "./contact-section";
-import DocumentList from "./document-list";
-import { ActivityCards, AwardBadges, PhotoGrid } from "./home-sections";
-import { contact, facts, foundation, parentLinks, photos, seasons } from "./home-data";
+import NewsFeed from "@/components/news-feed/news-feed";
+import DocumentList from "@/components/document-list/document-list";
+import ActivityCards from "@/components/activity-cards/activity-cards";
+import AwardBadges from "@/components/award-badges/award-badges";
+import PhotoGrid from "@/components/photo-grid/photo-grid";
+import { contact, facts, foundation, parentLinks, photos, seasons } from "@/data/home-data";
 
 const section = "px-[max(5vw,20px)] py-[clamp(48px,7vw,96px)]";
 const inner = "mx-auto max-w-[1240px]";
@@ -12,7 +13,7 @@ const heading = "text-[clamp(32px,4.4vw,52px)] leading-[1.05] text-balance";
 export default function Home() {
   return <main id="tartalom">
     <section id="fooldal" className="relative bg-[#d9efe6]">
-      <div className="flex flex-col gap-[clamp(12px,1.4vw,24px)] px-4 pt-7 pb-2 text-center min-[1101px]:absolute min-[1101px]:inset-x-[25%] min-[1101px]:top-[18.5%] min-[1101px]:bottom-[5%] min-[1101px]:p-0">
+      <div className="flex flex-col gap-[clamp(12px,1.4vw,24px)] px-4 pt-4 pb-2 text-center min-[1101px]:absolute min-[1101px]:inset-x-[25%] min-[1101px]:top-[10%] min-[1101px]:bottom-[5%] min-[1101px]:p-0">
         <h1 className="text-[clamp(30px,3.2vw,50px)] leading-[1.1] text-balance text-brand">Köszöntünk minden kedves látogatót óvodánk honlapján</h1>
         <NewsFeed />
       </div>
@@ -104,6 +105,5 @@ export default function Home() {
       </div>
     </section>
 
-    <ContactSection />
   </main>;
 }

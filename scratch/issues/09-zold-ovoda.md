@@ -21,7 +21,7 @@ Az oldalon három rövid szakasz van: a zöld címek jelvénnyel, a komposztál�
 
 Ezek segítenek a vázlatban, de a szöveget az óvodának jóvá kell hagynia:
 
-- Az Örökös Zöld Óvoda és a Madárbarát Óvoda cím szerepel a [app/home-data.ts](../../app/home-data.ts) fájlban, jelvényképpel együtt.
+- Az Örökös Zöld Óvoda és a Madárbarát Óvoda cím szerepel a [data/home-data.ts](../../data/home-data.ts) fájlban, jelvényképpel együtt.
 - A mentett Bemutatkozunk a kapcsolódó programok közt sorolja fel: Takarítási Világnap, Állatok Világnapja, Víz Világnapja, Föld Napja, Madarak és fák napja, Környezetvédelmi Világnap.
 - A mentett galériában van Föld hete, Víz Világnapja, Madarak és fák napja és Környezetvédelmi világnap (06. issue).
 
@@ -45,7 +45,7 @@ Ezek segítenek a vázlatban, de a szöveget az óvodának jóvá kell hagynia:
 
 ### Kész
 
-- Megjelenik az Örökös Zöld Óvoda és a Madárbarát Óvoda cím a jelvényével. Mindkettő az `app/home-data.ts` listájából jön: ha onnan kikerül, erről az oldalról is eltűnik.
+- Megjelenik az Örökös Zöld Óvoda és a Madárbarát Óvoda cím a jelvényével. Mindkettő a `data/home-data.ts` listájából jön: ha onnan kikerül, erről az oldalról is eltűnik.
 - A komposztálóról és a veteményeskertről csak annyit írunk, hogy az óvoda korábban vállalta a létrehozásukat, és a pedagógusok előadásokat tartottak róluk.
 - Hat visszatérő zöld program szerepel a Bemutatkozunk oldal listájából, és a 2026-os Föld hete projekt a galéria alapján.
 - Az útvonal felkerült az oldaltérképre, az ellenőrzőlista és a forráslista frissült.

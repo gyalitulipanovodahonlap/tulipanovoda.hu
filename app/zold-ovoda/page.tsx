@@ -1,10 +1,11 @@
 import Link from "next/link";
-import { awards } from "../home-data";
-import { ArticlePage, pageMetadata } from "../page-contents";
+import { awards } from "@/data/home-data";
+import ArticlePage from "@/components/content-page/article-page";
+import { pageMetadata } from "@/lib/page-metadata";
 
 export const metadata = pageMetadata("Zöld óvoda", "A Gyáli Tulipán Óvoda zöld címei, környezeti nevelése és zöld programjai.");
 
-// A címek az app/home-data.ts listájából jönnek; ami onnan kikerül, itt sem jelenik meg.
+// A címek a data/home-data.ts listájából jönnek; ami onnan kikerül, itt sem jelenik meg.
 const greenAwards = awards.filter(([image]) => ["orokos-zold-ovoda", "madarbarat-ovoda"].includes(image));
 
 const events = [
@@ -17,7 +18,7 @@ const events = [
 ];
 
 export default function Page() {
-  return <ArticlePage title="Zöld óvoda">
+  return <ArticlePage>
     <h2>Zöld címeink</h2>
     <ul>{greenAwards.map(([image, title]) => <li key={image}>{title}</li>)}</ul>
     <div className="my-6 flex flex-wrap items-center gap-8">

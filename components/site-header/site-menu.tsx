@@ -1,8 +1,8 @@
 "use client";
 import { useState, type KeyboardEvent, type MouseEvent } from "react";
 import ChevronDown from "lucide-react/icons/chevron-down";
-import { menu, type MenuItem } from "./menu-links";
-import SiteLink from "./site-link";
+import { menu, type MenuItem } from "@/data/menu-links";
+import SiteLink from "@/components/ui/site-link";
 
 // One list for both sizes: a row with dropdowns above 1100px, a "Menü" panel below.
 export default function SiteMenu() {

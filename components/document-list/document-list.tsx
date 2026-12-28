@@ -1,6 +1,6 @@
-import { linkType, type SiteDocument } from "./documents-data";
-import { contact } from "./home-data";
-import SiteLink from "./site-link";
+import { linkType, type SiteDocument } from "@/data/documents-data";
+import { contact } from "@/data/home-data";
+import SiteLink from "@/components/ui/site-link";
 
 const row = "flex items-center justify-between gap-4 border-t-2 border-ink py-[18px]";
 

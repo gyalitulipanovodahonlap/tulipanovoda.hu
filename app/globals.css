@@ -22,16 +22,35 @@
  h1, h2, h3 { @apply m-0 font-extrabold; }
  a, button, summary { @apply focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-ink; -webkit-tap-highlight-color: transparent; }
 }
+@keyframes garden-drift { from { transform: translateY(8%); } to { transform: translateY(-8%); } }
 @layer components {
- /* The illustrated garden behind the welcome and the contact details. */
- .hero-art { aspect-ratio: 1880/1013; background: #c6e9da url('/images/hatter.jpg') center/cover no-repeat; }
- .contact-art { background: #c6e9da url('/images/hatter.jpg') center top/cover no-repeat; padding: clamp(130px,15vw,230px) 24px clamp(48px,6vw,90px); }
+ /* The illustrated garden behind the welcome. */
+ .hero-art { aspect-ratio: 1880/1013; background: #c6e9da url('/images/hatter.webp') center/cover no-repeat; }
  @media (max-width: 1100px) {
-  .hero-art { background-image: linear-gradient(#d9efe6, transparent 14%), url('/images/hatter.jpg'); }
+  .hero-art { background-image: linear-gradient(#d9efe6, transparent 14%), url('/images/hatter.webp'); }
  }
  @media (max-width: 600px) {
-  .hero-art { aspect-ratio: 700/1013; background-image: linear-gradient(#d9efe6, transparent 14%), url('/images/hatter-telefon.jpg'); }
-  .contact-art { background: #c6e9da; padding: 48px 16px; }
+  .hero-art { aspect-ratio: 700/1013; background-image: linear-gradient(#d9efe6, transparent 14%), url('/images/hatter.webp'); background-position: left center; }
+ }
+ /* Inner pages fill the window below the 83px header; the panel scrolls, the garden drifts behind it. */
+ .page-garden { @apply relative isolate flex justify-center overflow-hidden p-4 min-[1101px]:py-5; height: max(calc(100svh - 83px), 480px); background: #c6e9da; timeline-scope: --page-scroll; }
+ .page-garden-art { @apply absolute inset-x-0 -z-10; top: -10%; height: 120%; background: url('/images/hatter.webp') left center/cover no-repeat; }
+ .page-panel { @apply flex h-full w-full max-w-[680px] overflow-hidden rounded-[20px] bg-white min-[1101px]:w-1/2 min-[1101px]:max-w-[860px]; }
+ .page-scroll { @apply @container my-3 mr-1.5 min-w-0 flex-1 overflow-y-auto px-5 py-3 min-[601px]:px-8 min-[601px]:py-5; scroll-timeline: --page-scroll block; }
+ @media (min-width: 1101px) {
+  .page-garden-art { background-position: center; }
+ }
+ /* Browsers without scroll-driven animations show a still background. */
+ @supports (animation-timeline: --page-scroll) and (timeline-scope: --page-scroll) {
+  @media (prefers-reduced-motion: no-preference) {
+   .page-garden-art { animation: garden-drift linear both; animation-timeline: --page-scroll; }
+  }
+ }
+ @media print {
+  .page-garden { display: block; height: auto; padding: 0; overflow: visible; background: none; }
+  .page-garden-art { display: none; }
+  .page-panel { display: block; width: auto; height: auto; max-width: none; max-height: none; overflow: visible; }
+  .page-scroll { overflow: visible; }
  }
  .news-scroll::-webkit-scrollbar { width: 12px; }
  .news-scroll::-webkit-scrollbar-track { background: #e6f5ef; border-radius: 6px; }

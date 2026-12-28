@@ -1,9 +1,10 @@
-import { ArticlePage, pageMetadata } from "../page-contents";
+import ArticlePage from "@/components/content-page/article-page";
+import { pageMetadata } from "@/lib/page-metadata";
 
 export const metadata = pageMetadata("Iskolaérettség", "Mitől iskolaérett egy gyerek? A testi fejlettség, az érzékszervek, a mozgás, a beszéd és a feladattudat szerepe az iskolakezdésben.");
 
 export default function Page() {
-  return <ArticlePage title="Iskolaérettség">
+  return <ArticlePage>
     <p>Mi is iskolába készülünk! Ezen az oldalon az iskolaérettség kritériumait foglaljuk össze.</p>
     <h2>Testi fejlettség</h2>
     <p>Az iskolakezdéshez megfelelő testi fejlettség kell, hogy a gyerek gond nélkül megbirkózzon a megnövekedett fizikai és mentális kihívásokkal.</p>

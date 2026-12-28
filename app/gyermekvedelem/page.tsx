@@ -1,12 +1,13 @@
-import { contact } from "../home-data";
-import { ArticlePage, pageMetadata } from "../page-contents";
+import { contact } from "@/data/home-data";
+import ArticlePage from "@/components/content-page/article-page";
+import { pageMetadata } from "@/lib/page-metadata";
 
 export const metadata = pageMetadata("Gyermekvédelem", "Hogyan segítjük a gyerekeket és a családokat a Gyáli Tulipán Óvodában, kikkel működünk együtt, és kihez fordulhatnak a szülők?");
 
 const [, officeEmail] = contact.emails[0];
 
 export default function Page() {
-  return <ArticlePage title="Gyermekvédelem">
+  return <ArticlePage>
     <p>A legfontosabb célunk, hogy megvédjük a gyerekeket, megóvjuk a testi-lelki egészségüket, és segítsük személyiségük kibontakozását.</p>
     <p>Szeretnénk, ha minden gyerek szívesen járna óvodába, és szeretné a társait és a felnőtteket, akik nevelik. A családok helyzetét is igyekszünk megismerni, hogy nehéz időszakban segíteni tudjunk.</p>
     <h2>Miben segítünk?</h2>

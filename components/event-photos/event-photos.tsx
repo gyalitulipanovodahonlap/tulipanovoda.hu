@@ -3,7 +3,7 @@ import { useRef, useState, type KeyboardEvent } from "react";
 import ChevronLeft from "lucide-react/icons/chevron-left";
 import ChevronRight from "lucide-react/icons/chevron-right";
 import X from "lucide-react/icons/x";
-import type { GalleryPhoto } from "../gallery-data";
+import type { GalleryPhoto } from "@/data/gallery-data";
 
 const control = "grid size-12 shrink-0 cursor-pointer place-items-center rounded-full bg-white text-brand-green focus-visible:outline-white";
 
@@ -19,7 +19,7 @@ export default function EventPhotos({ title, photos }: { title: string; photos: 
   };
 
   return <>
-    <ul role="list" className="mt-4 grid grid-cols-2 gap-3 min-[801px]:grid-cols-3 min-[1101px]:grid-cols-4">
+    <ul role="list" className="mt-4 grid grid-cols-2 gap-3 @min-[560px]:grid-cols-3">
       {photos.map((item, i) => <li key={i}>
         <button type="button" className="block w-full cursor-pointer overflow-hidden rounded-[14px]" onClick={() => { setIndex(i); dialog.current?.showModal(); }}>
           <img src={`/images/${item.image}`} alt={item.alt} width={item.width} height={item.height} loading="lazy" className="aspect-[4/3] h-auto w-full object-cover" />

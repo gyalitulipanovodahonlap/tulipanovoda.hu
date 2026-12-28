@@ -1,5 +1,6 @@
-import { contact, foundation } from "../home-data";
-import { ArticlePage, pageMetadata } from "../page-contents";
+import { contact, foundation } from "@/data/home-data";
+import ArticlePage from "@/components/content-page/article-page";
+import { pageMetadata } from "@/lib/page-metadata";
 
 export const metadata = pageMetadata("Támogatóink", "Köszönjük a Gyáli Tulipán Óvoda támogatóinak a segítséget! Így támogathatja Ön is az óvodát: adója 1%-ával vagy más felajánlással.");
 
@@ -7,7 +8,7 @@ const [, officeEmail] = contact.emails[0];
 
 // Támogató neve csak az ő hozzájárulásával kerülhet ki az oldalra.
 export default function Page() {
-  return <ArticlePage title="Támogatóink">
+  return <ArticlePage>
     <h2>Köszönjük a segítséget!</h2>
     <p>Az évek során szülők, családok és cégek is segítették óvodánkat. Hálásan köszönjük mindenkinek, aki ajándékkal vagy a munkájával örömet szerzett a gyerekeknek.</p>
     <p>Korábban többek között ezeket kaptuk:</p>

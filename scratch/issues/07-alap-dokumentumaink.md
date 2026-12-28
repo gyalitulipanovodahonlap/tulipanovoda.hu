@@ -2,7 +2,7 @@
 
 - **Útvonal:** `/alap-dokumentumaink/`
 - **Kód:** [app/alap-dokumentumaink/page.tsx](../../app/alap-dokumentumaink/page.tsx)
-- **Állapot:** Az oldal elkészült, a hét PDF-re és az óvoda válaszaira vár
+- **Állapot:** Az oldal és a hét PDF kész, az óvoda válaszaira vár
 - **Forrás:** `/Users/viktor/Downloads/tulipanovi/Alap dokumentumaink _ Tulipán Óvoda.html`
 
 ## Jelenlegi állapot
@@ -24,7 +24,7 @@ Kiinduló állapot (a mostanit lásd lent): az oldalon a `ComingSoon` szöveg l�
 ## Teendők
 
 - [ ] A hét fájl bekerül a `public/` mappába, változatlan néven, hogy a régi linkek is működjenek.
-- [x] A hét bejegyzés bekerül az [app/documents-data.ts](../../app/documents-data.ts) fájlba (`href`, `title`, `note`; a `note` a dátum).
+- [x] A hét bejegyzés bekerül a [data/documents-data.ts](../../data/documents-data.ts) fájlba (`href`, `title`, `note`; a `note` a dátum).
 - [x] A `ComingSoon` helyére `ContentPage` és `DocumentList` kerül, ugyanúgy, mint az [Ebéd oldalon](../../app/ebed/page.tsx).
 - [x] A régi bevezető („jobb egérgomb”, Internet Explorer, Adobe Reader) **nem** kerül át: elavult.
 - [x] A `pageMetadata` leírása valódi mondat lesz.
@@ -50,16 +50,16 @@ Kiinduló állapot (a mostanit lásd lent): az oldalon a `ComingSoon` szöveg l�
 
 ### Kész
 
-- Az oldalon mind a hét dokumentum címe és dátuma látszik, a régi oldal sorrendjében. A lista az [app/documents-data.ts](../../app/documents-data.ts) `coreDocuments` tömbje.
+- Az oldalon mind a hét dokumentum címe és dátuma látszik, a régi oldal sorrendjében. A lista a [data/documents-data.ts](../../data/documents-data.ts) `coreDocuments` tömbje.
 - Amelyik fájl hiányzik, annak a sora nem link. A lista alatt egy mondat jelzi, hogy ezek az óvodától kérhetők, a titkárság telefonszámával és e-mail-címével. Ha már egy fájl sem hiányzik, a mondat magától eltűnik.
-- A megoldás a közös [app/document-list.tsx](../../app/document-list.tsx) része, ezért a 08-as és a 17-es issue is használhatja.
+- A megoldás a közös [components/document-list/document-list.tsx](../../components/document-list/document-list.tsx) része, ezért a 08-as és a 17-es issue is használhatja.
 - Az oldal felkerült a sitemapre.
 - A `npx tsc --noEmit` és az `npm run build` hiba nélkül lefutott. Az oldalt 390 és 1280 képpont szélességben is megnéztük.
 
 ### Egy dokumentum bekapcsolása
 
 1. A PDF a `public/` mappába kerül, pontosan a fenti táblázatban szereplő útvonalon és néven.
-2. Az [app/documents-data.ts](../../app/documents-data.ts) fájlban a dokumentum sorából törölni kell ezt: `, missing: true`.
+2. A [data/documents-data.ts](../../data/documents-data.ts) fájlban a dokumentum sorából törölni kell ezt: `, missing: true`.
 
 ### Nincs kész
 

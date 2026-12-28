@@ -1,13 +1,14 @@
-import { contact } from "../home-data";
-import { jobs } from "../jobs-data";
-import { ArticlePage, pageMetadata } from "../page-contents";
+import { contact } from "@/data/home-data";
+import { jobs } from "@/data/jobs-data";
+import ArticlePage from "@/components/content-page/article-page";
+import { pageMetadata } from "@/lib/page-metadata";
 
 export const metadata = pageMetadata("Állásajánlataink", "Meghirdetett állások a Gyáli Tulipán Óvodában, és a titkárság elérhetősége érdeklődőknek.");
 
 const [, officeEmail] = contact.emails[0];
 
 export default function Page() {
-  return <ArticlePage title="Állásajánlataink">
+  return <ArticlePage>
     {jobs.length === 0
       ? <p>Jelenleg nincs meghirdetett állás a honlapunkon. Ha szívesen dolgozna nálunk, érdeklődjön a titkárságon:</p>
       : <>

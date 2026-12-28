@@ -29,7 +29,7 @@ A régi Ebéd oldal törzsében az „Étkezési díj” még a régebbi `wp-con
 
 - [x] Az öt fájl bekerül, és mind megnyílik vagy letöltődik.
 - [ ] Az óvoda megerősíti, hogy a 2025-ös nyilatkozatok és a 2024-es tájékoztatók még érvényesek.
-- [ ] Meg kell kérdezni, **változik-e a díj 2027. január 1-től**. Ha igen, az [app/documents-data.ts](../../app/documents-data.ts) `etkezesiDij` bejegyzése és a főoldali hír is frissül.
+- [ ] Meg kell kérdezni, **változik-e a díj 2027. január 1-től**. Ha igen, a [data/documents-data.ts](../../data/documents-data.ts) `etkezesiDij` bejegyzése és a főoldali hír is frissül.
 - [x] A dokumentumokban nincs kitöltött, személyes adatot tartalmazó példány.
 
 ## Kész, ha
@@ -49,7 +49,7 @@ A régi Ebéd oldal törzsében az „Étkezési díj” még a régebbi `wp-con
 
 - Mind az öt dokumentum a `public/wp-content/uploads/` mappában van, a régi néven és útvonalon. A Wayback Machine mentéseiből származnak, változtatás nélkül. Mind üres nyomtatvány vagy tájékoztató, kitöltött személyes adat nincs bennük.
 - A mentések napja: étkezési díj 2026-03-04, ingyenes étkezési nyilatkozat 2026-03-04, átutalásos nyilatkozat 2026-03-05, speciális étrend 2024-09-25, ingyenes étkeztetési tájékoztató 2025-05-04.
-- A dokumentumok fölött egy mondat mutatja a napi díjat (bruttó 880 Ft, 2026. január 1-től, a rendelet számával). A szövege az [app/documents-data.ts](../../app/documents-data.ts) `mealFeeNote` sora.
+- A dokumentumok fölött egy mondat mutatja a napi díjat (bruttó 880 Ft, 2026. január 1-től, a rendelet számával). A szövege a [data/documents-data.ts](../../data/documents-data.ts) `mealFeeNote` sora.
 - A lefordított oldalon (`vite preview`) mind az öt cím 200-as választ, helyes fájltípust és az eredetivel bájtra azonos fájlt ad. Az Ebéd oldal, a menü és a főoldal ezekre a címekre mutat.
 - A `npx tsc --noEmit` és az `npm run build` hiba nélkül lefutott. Az oldalt 390 és 1280 képpont szélességben is megnéztük.
 
@@ -57,4 +57,4 @@ A régi Ebéd oldal törzsében az „Étkezési díj” még a régebbi `wp-con
 
 - **Bankszámlaszám:** az átutalásos nyilatkozatban nyomtatott számlaszám szerepel, és a szülők erre fizetnek. Az óvodának számjegyenként ellenőriznie kell, hogy ma is ez az érvényes. Ezt élesítés előtt kell megtenni, mert mi nem tudtuk ellenőrizni.
 - **Érvényesség:** az óvodának meg kell erősítenie, hogy mind az öt dokumentum a jelenleg használt változat. A mentések 2024 és 2026 márciusa közöttiek, azóta lehet újabb.
-- **Díj 2027. január 1-től:** nem tudjuk, változik-e. Ha igen, az [app/documents-data.ts](../../app/documents-data.ts) `etkezesiDij` és `mealFeeNote` sora, valamint a főoldali hír is frissítendő.
+- **Díj 2027. január 1-től:** nem tudjuk, változik-e. Ha igen, a [data/documents-data.ts](../../data/documents-data.ts) `etkezesiDij` és `mealFeeNote` sora, valamint a főoldali hír is frissítendő.

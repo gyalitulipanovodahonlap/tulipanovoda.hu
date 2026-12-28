@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { ArticlePage, pageMetadata } from "../page-contents";
+import ArticlePage from "@/components/content-page/article-page";
+import { pageMetadata } from "@/lib/page-metadata";
 
 export const metadata = pageMetadata("Bemutatkozunk", "A Gyáli Tulipán Óvoda bemutatkozása: története, épülete, szakemberei, nevelési programja és rendezvényei.");
 
@@ -31,7 +32,7 @@ const events = [
 ];
 
 export default function Page() {
-  return <ArticlePage title="Bemutatkozunk">
+  return <ArticlePage>
     <img src="/images/fobejarat.jpg" alt="A Tulipán Óvoda főbejárata" width="1200" height="730" className="mb-10 block h-auto w-full rounded-[20px]" />
     <h2>Az óvodánkról</h2>
     <p>Az óvodát Gyál Város Önkormányzata alapította. 2006. szeptember 1-jén nyitottuk meg kapuinkat, akkor még 175 férőhellyel.</p>
@@ -51,6 +52,6 @@ export default function Page() {
     <h2>Térítésmentes foglalkozások</h2>
     <p>A foglalkozásokat a <Link href="/szolgaltatasaink/">Szolgáltatásaink</Link> oldalon mutatjuk be.</p>
     <h2>Rendezvényeink, programjaink</h2>
-    <ul className="gap-x-10 min-[801px]:columns-2">{events.map((event) => <li key={event} className="break-inside-avoid">{event}</li>)}</ul>
+    <ul className="gap-x-10 @min-[560px]:columns-2">{events.map((event) => <li key={event} className="break-inside-avoid">{event}</li>)}</ul>
   </ArticlePage>;
 }

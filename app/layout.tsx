@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { SITE_URL } from "../lib/site-url";
-import SiteFooter from "./site-footer";
-import SiteHeader from "./site-header";
+import SiteFooter from "@/components/site-footer/site-footer";
+import SiteHeader from "@/components/site-header/site-header";
 import "./globals.css";
 export const metadata: Metadata = {
  metadataBase: new URL(SITE_URL),

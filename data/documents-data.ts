@@ -14,18 +14,18 @@ export const documents = {
 
 // Az Alap dokumentumaink oldal listája, a megjelenés sorrendjében.
 export const coreDocuments: SiteDocument[] = [
-  { href: "/wp-content/uploads/2025/11/Munkaterv-2025-26_s.pdf", title: "Munkaterv", note: "2025/2026", missing: true },
-  { href: "/wp-content/uploads/2025/11/Ped.pr_.-2025.09.01_s.pdf", title: "Pedagógiai program", note: "2025.09.01.", missing: true },
-  { href: "/wp-content/uploads/2025/11/SZMSZ-2025.09.01-1_s.pdf", title: "Szervezeti és Működési Szabályzat", note: "2025.09.01.", missing: true },
-  { href: "/wp-content/uploads/2025/11/Hazirend-2025.09.01_s.pdf", title: "Házirend", note: "2025.09.01.", missing: true },
-  { href: "/wp-content/uploads/2025/11/Kozzeteteli-lista-2025.10.01.pdf", title: "Közzétételi lista", note: "2025.10.01.", missing: true },
-  { href: "/wp-content/uploads/2025/11/Gyakornoki-szabalyzat-2025.-09.-01.pdf", title: "Gyakornoki szabályzat", note: "2025.09.01.", missing: true },
-  { href: "/wp-content/uploads/2023/11/kirandulasok_eljarasi_rendje-2023.pdf", title: "Kirándulás eljárásrend", note: "2024.09.01.", missing: true },
+  { href: "/wp-content/uploads/2025/11/Munkaterv-2025-26_s.pdf", title: "Munkaterv", note: "2025/2026" },
+  { href: "/wp-content/uploads/2025/11/Ped.pr_.-2025.09.01_s.pdf", title: "Pedagógiai program", note: "2025.09.01." },
+  { href: "/wp-content/uploads/2025/11/SZMSZ-2025.09.01-1_s.pdf", title: "Szervezeti és Működési Szabályzat", note: "2025.09.01." },
+  { href: "/wp-content/uploads/2025/11/Hazirend-2025.09.01_s.pdf", title: "Házirend", note: "2025.09.01." },
+  { href: "/wp-content/uploads/2025/11/Kozzeteteli-lista-2025.10.01.pdf", title: "Közzétételi lista", note: "2025.10.01." },
+  { href: "/wp-content/uploads/2025/11/Gyakornoki-szabalyzat-2025.-09.-01.pdf", title: "Gyakornoki szabályzat", note: "2025.09.01." },
+  { href: "/wp-content/uploads/2023/11/kirandulasok_eljarasi_rendje-2023.pdf", title: "Kirándulás eljárásrend", note: "2024.09.01." },
 ];
 
 // A Munkaközösségeink oldal listája.
 export const workGroupDocuments: SiteDocument[] = [
-  { href: "/wp-content/uploads/2023/12/Fejlesztest-elosegito-Munkakozosseg.pdf", title: "Fejlesztést elősegítő Munkaközösség", note: "A munkaközösség bemutatása", missing: true },
+  { href: "/wp-content/uploads/2023/12/Fejlesztest-elosegito-Munkakozosseg.pdf", title: "Fejlesztést elősegítő Munkaközösség", note: "A munkaközösség bemutatása" },
 ];
 
 // Az Ebéd oldal tetején látszik. Díjváltozáskor a fenti etkezesiDij bejegyzéssel együtt kell átírni.

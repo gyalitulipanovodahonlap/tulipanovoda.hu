@@ -1,7 +1,7 @@
-import ContentPage from "../content-page";
-import { pageMetadata } from "../page-contents";
-import { paidActivities } from "../home-data";
-import { ActivityCards } from "../home-sections";
+import ContentPage from "@/components/content-page/content-page";
+import { pageMetadata } from "@/lib/page-metadata";
+import { paidActivities } from "@/data/home-data";
+import ActivityCards from "@/components/activity-cards/activity-cards";
 
 export const metadata = pageMetadata("Szolgáltatásaink", "Térítésmentes és térítéses foglalkozások a Gyáli Tulipán Óvodában.");
 
@@ -9,7 +9,7 @@ const heading = "mb-3 text-[clamp(26px,3vw,36px)] leading-[1.15] text-balance te
 const panel = "rounded-[20px] p-[clamp(12px,2vw,28px)]";
 
 export default function Page() {
-  return <ContentPage title="Szolgáltatásaink">
+  return <ContentPage>
     <p className="max-w-[760px] text-lg">Ez a <strong>2025/2026-os nevelési év</strong> kínálata. Az aktuális foglalkozásokról és időpontokról a csoportos óvodapedagógusok adnak felvilágosítást.</p>
     <section className="mt-10">
       <h2 className={heading}>Térítésmentes szolgáltatásaink</h2>
