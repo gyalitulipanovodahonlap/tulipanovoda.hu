@@ -1,11 +1,16 @@
 'use client'
 import { useState, type KeyboardEvent, type MouseEvent } from 'react'
+import { usePathname } from 'next/navigation'
 import ChevronDown from 'lucide-react/icons/chevron-down'
 import { menu, type MenuItem } from '@/data/menu-links'
 import SiteLink from '@/components/ui/site-link'
 
+// The site's links end in a slash, but the router may report the path without one.
+const withSlash = (path: string) => (path.endsWith('/') ? path : `${path}/`)
+
 // One list for both sizes: a row with dropdowns above 1100px, a "Menü" panel below.
 export default function SiteMenu() {
+    const pathname = withSlash(usePathname())
     const [open, setOpen] = useState(false)
     const [submenu, setSubmenu] = useState('')
     const close = () => {
@@ -43,6 +48,7 @@ export default function SiteMenu() {
                         <Item
                             key={item.label}
                             item={item}
+                            pathname={pathname}
                             expanded={submenu === item.label}
                             onToggle={() => setSubmenu(submenu === item.label ? '' : item.label)}
                             onNavigate={onNavigate}
@@ -56,21 +62,27 @@ export default function SiteMenu() {
 
 function Item({
     item,
+    pathname,
     expanded,
     onToggle,
     onNavigate,
 }: {
     item: MenuItem
+    pathname: string
     expanded: boolean
     onToggle: () => void
     onNavigate: (event: MouseEvent<HTMLAnchorElement>) => void
 }) {
+    // The dropdown is usually closed, so its parent is underlined too when one of its pages is open.
+    const active = item.href === pathname || item.children?.some((link) => link.href === pathname)
+
     return (
         <li className='group relative flex flex-wrap items-center justify-between border-t border-mint min-[1101px]:flex-nowrap min-[1101px]:border-0'>
             <SiteLink
                 href={item.href}
                 onClick={onNavigate}
-                className='flex min-h-12 flex-1 items-center text-lg leading-[1.3] font-bold text-brand-green hover:underline min-[1101px]:min-h-11 min-[1101px]:text-[15px]'
+                aria-current={item.href === pathname ? 'page' : undefined}
+                className={`${active ? 'underline' : ''} flex min-h-12 flex-1 items-center text-lg leading-[1.3] font-bold text-brand-green hover:underline min-[1101px]:min-h-11 min-[1101px]:text-[15px]`}
             >
                 {item.label}
             </SiteLink>
@@ -93,7 +105,8 @@ function Item({
                                 <SiteLink
                                     href={link.href}
                                     onClick={onNavigate}
-                                    className='flex min-h-12 items-center px-4 py-1.5 text-lg leading-[1.3] font-bold text-[#1f5a0e] hover:bg-white hover:underline min-[1101px]:min-h-11 min-[1101px]:text-[15px]'
+                                    aria-current={link.href === pathname ? 'page' : undefined}
+                                    className='flex min-h-12 items-center px-4 py-1.5 text-lg leading-[1.3] font-bold text-[#1f5a0e] hover:bg-white hover:underline aria-[current=page]:underline min-[1101px]:min-h-11 min-[1101px]:text-[15px]'
                                 >
                                     {link.label}
                                 </SiteLink>
