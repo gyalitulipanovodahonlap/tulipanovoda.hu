@@ -1,2 +1,2 @@
 // The public domain, independent of localhost and the workers.dev preview host.
-export const SITE_URL = "https://tulipanovoda.hu";
+export const SITE_URL = 'https://tulipanovoda.hu'
