@@ -19,7 +19,7 @@
 - [x] Büszkeségeink `/buszkesegeink/` (2010 és 2015 közötti eredmények, nevek nélkül, 2017-es archív mentésből; az óvodának még jóvá kell hagynia, és újabb eredmények kellenek)
 - [x] Eseményeink képekben `/galeria/` (31 esemény szöveges listája és a képnézegető kész; fénykép még nincs fent: szülői hozzájárulás és teljes méretű képek kellenek)
 - [x] Támogatóink `/tamogatoink/` (nevek nélküli köszönet a 2017-es archív mentés alapján és az 1%-os felajánlás; az óvodának még jóvá kell hagynia, a támogatók neve hozzájárulásra vár, a régi képek hiányoznak)
-- [x] Tulipán Hírmondó `/havi-hireink/` (kilenc lapszám PDF-je fent van, 2026-12-28-án a régi honlapról letöltve; a 2026. januári szám hiányzik)
+- [x] Tulipán Hírmondó `/havi-hireink/` (mind a tíz lapszám PDF-je fent van; a 2026. januári külön került fel, a többi 2026-12-28-án a régi honlapról letöltve)
 - [x] Állásajánlataink `/allasajanlataink/` (most nincs meghirdetett állás; az óvodának meg kell erősítenie; új állás a `data/jobs-data.ts` fájlba kerül)
 
 ## Jóváhagyásra vár
@@ -32,41 +32,42 @@ Az oldal szövege látható, de csak tervezet. Jóváhagyás után vegye fel az 
 
 A linkek készen állnak. A fájlokat pontosan ezen a néven kell a `public/` mappába tenni:
 
-- [x] `wp-content/uploads/2026/01/2026.januar-1-tol-ervenyes-etkezesi-dijak.pdf`
-- [x] `wp-content/uploads/2025/11/NYILATKOZAT2025_ingyenes_ovodai_etkezeshez-osszeg-nelkuli.docx`
-- [x] `wp-content/uploads/2025/11/NYILATKOZAT2025-atutalasos-etkezes-befizeteshez.docx`
-- [x] `wp-content/uploads/2024/09/spec-etk.pdf`
-- [x] `wp-content/uploads/2024/09/tajekoztato.pdf`
-- [x] `wp-content/uploads/2024/10/korzethatar.pdf` (2025-05-04-i archív mentésből; az óvoda erősítse meg, hogy érvényes)
+- [x] `dokumentumok/ebed/2026.januar-1-tol-ervenyes-etkezesi-dijak.pdf`
+- [x] `dokumentumok/ebed/NYILATKOZAT2025_ingyenes_ovodai_etkezeshez-osszeg-nelkuli.docx`
+- [x] `dokumentumok/ebed/NYILATKOZAT2025-atutalasos-etkezes-befizeteshez.docx`
+- [x] `dokumentumok/ebed/spec-etk.pdf`
+- [x] `dokumentumok/ebed/tajekoztato.pdf`
+- [x] `dokumentumok/fooldal/korzethatar.pdf` (2025-05-04-i archív mentésből; az óvoda erősítse meg, hogy érvényes)
 - [ ] 1%-os felhívás: a régi `wp-content/uploads/2025/03/CamScanner-2025.-03.-10.-11.23.pdf` címen az archívumban talált változat egy lejárt, 2025-ös iskolai beiratkozási hirdetmény, ezért nem tettük ki, és a link is lekerült. A valódi felhívást az óvodától kell kérni.
 - [x] `wp-content/uploads/2026/11/CamScanner-18.11.2026-13.331_1.jpg`: már nem kell, a lejárt áramszünetes hír törölve
 
 Alap dokumentumaink: mind a hét fájl a helyén van (2026-12-28-án a régi honlapról letöltve).
 
-- [x] `wp-content/uploads/2025/11/Munkaterv-2025-26_s.pdf`
-- [x] `wp-content/uploads/2025/11/Ped.pr_.-2025.09.01_s.pdf`
-- [x] `wp-content/uploads/2025/11/SZMSZ-2025.09.01-1_s.pdf`
-- [x] `wp-content/uploads/2025/11/Hazirend-2025.09.01_s.pdf`
-- [x] `wp-content/uploads/2025/11/Kozzeteteli-lista-2025.10.01.pdf`
-- [x] `wp-content/uploads/2025/11/Gyakornoki-szabalyzat-2025.-09.-01.pdf`
-- [x] `wp-content/uploads/2023/11/kirandulasok_eljarasi_rendje-2023.pdf`
+- [x] `dokumentumok/alap-dokumentumaink/Munkaterv-2025-26_s.pdf`
+- [x] `dokumentumok/alap-dokumentumaink/Ped.pr_.-2025.09.01_s.pdf`
+- [x] `dokumentumok/alap-dokumentumaink/SZMSZ-2025.09.01-1_s.pdf`
+- [x] `dokumentumok/alap-dokumentumaink/Hazirend-2025.09.01_s.pdf`
+- [x] `dokumentumok/alap-dokumentumaink/Kozzeteteli-lista-2025.10.01.pdf`
+- [x] `dokumentumok/alap-dokumentumaink/Gyakornoki-szabalyzat-2025.-09.-01.pdf`
+- [x] `dokumentumok/alap-dokumentumaink/kirandulasok_eljarasi_rendje-2023.pdf`
 
 Munkaközösségeink: a fájl a helyén van (2026-12-28-án a régi honlapról letöltve). A benne szereplő munkatársak nevéhez a honlap kezelőjének 2026-12-28-i közlése szerint megvan a hozzájárulás.
 
-- [x] `wp-content/uploads/2023/12/Fejlesztest-elosegito-Munkakozosseg.pdf`
+- [x] `dokumentumok/munkakozossegeink/Fejlesztest-elosegito-Munkakozosseg.pdf`
 
-Tulipán Hírmondó: mind a kilenc fájl a helyén van (2026-12-28-án a régi honlapról letöltve). A gyerekek fényképeihez és a munkatársak nevéhez a honlap kezelőjének 2026-12-28-i közlése szerint megvan a hozzájárulás.
+Tulipán Hírmondó: a régi honlapon elérhető mind a kilenc fájl a helyén van (2026-12-28-án a régi honlapról letöltve). A gyerekek fényképeihez és a munkatársak nevéhez a honlap kezelőjének 2026-12-28-i közlése szerint megvan a hozzájárulás.
 
-- [x] `wp-content/uploads/2026/09/Tulipan-Hirek_Junius_Mehecske-csoport.pdf`
-- [x] `wp-content/uploads/2026/09/Tulipan-Hirek-Napocska-csoport-Majus.pdf`
-- [x] `wp-content/uploads/2026/09/Tulipan-Hirek_Pillango-csoport_Aprilis.pdf`
-- [x] `wp-content/uploads/2026/09/Tulipan-Hirek_Napraforgo-csoport_marcius.pdf`
-- [x] `wp-content/uploads/2026/09/Tulipan-Hirek_Katica-csoport_Februar_pdf.pdf`
-- [x] `wp-content/uploads/2026/01/Tulipan-Hirek-Ozike-csoport-December.pdf`
-- [x] `wp-content/uploads/2025/12/Tulipan-Hirek-Maci-csoport-November2.pdf`
-- [x] `wp-content/uploads/2025/11/Tulipan-hirek-Virag-csoport-Oktober.pdf`
-- [x] `wp-content/uploads/2025/11/Tulipan-hirek-Delfin-csoport-Szeptember.pdf`
-- [ ] 2026. január (Halacska csoport): a régi oldalon sem volt PDF, az óvodától kell kérni
+- [x] `dokumentumok/havi-hireink/Tulipan-Hirek_Junius_Mehecske-csoport.pdf`
+- [x] `dokumentumok/havi-hireink/Tulipan-Hirek-Napocska-csoport-Majus.pdf`
+- [x] `dokumentumok/havi-hireink/Tulipan-Hirek_Pillango-csoport_Aprilis.pdf`
+- [x] `dokumentumok/havi-hireink/Tulipan-Hirek_Napraforgo-csoport_marcius.pdf`
+- [x] `dokumentumok/havi-hireink/Tulipan-Hirek_Katica-csoport_Februar_pdf.pdf`
+- [x] `dokumentumok/havi-hireink/Tulipan-Hirek-Ozike-csoport-December.pdf`
+- [x] `dokumentumok/havi-hireink/Tulipan-Hirek-Maci-csoport-November2.pdf`
+- [x] `dokumentumok/havi-hireink/Tulipan-hirek-Virag-csoport-Oktober.pdf`
+- [x] `dokumentumok/havi-hireink/Tulipan-hirek-Delfin-csoport-Szeptember.pdf`
+- [x] `dokumentumok/havi-hireink/Tulipan-Hirek-Halacska-csoport-Januar.pdf` (a régi oldalon nem volt PDF; 2026-12-28-án külön került fel)
+- [ ] 2026. január (Halacska csoport): a hozzájárulás megerősítése a fényképekhez és a nevekhez
 
 ## Ellenőrizendő adatok
 
