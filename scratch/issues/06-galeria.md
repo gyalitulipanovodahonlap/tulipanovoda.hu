@@ -101,3 +101,10 @@ Amíg ez nincs meg, a képek nem kerülhetnek ki. A felület addig is elkészít
 - **Adatvédelmi oldal:** a fényképekről szóló részt a 18. issue-ban kell rendezni.
 - **Főoldali képek:** a főoldal külön listából dolgozik, ebben az issue-ban nem módosítottuk. Engedélyezett képek után bővíthető.
 - **Megerősítendő címek és dátumok:** a „Bozsik” esemény pontos nevét nem ismerjük. A 3. adventi gyertyagyújtásnál a forrás csak a 2025-ös évet adja meg; a sorrend és az ünnep alapján decemberhez soroltuk.
+
+## Frissítés (2026-12-30): képek a Drive-ból, közzététel nélkül
+
+- Elkészült a `npm run gallery:sync` parancs (`scripts/gallery/`): a Drive „Publikálható” mappájából R2-re teszi a képeket, és frissíti a `gallery.json` fájlt. Használat és beállítás: README, „Galéria”.
+- Az oldal eseményenként lapozható képsort mutat, a panel itt szélesebb. A dátumok és a „nincsenek fent” mondat lekerültek.
+- Az események is a Drive-ból jönnek, a mappák nevével. A beépített lista (`data/gallery-data.ts`) megszűnt; a régi események a fenti táblázatban vannak.
+- Csak tesztadatokkal ellenőriztük. **Nincs kész:** a Google- és R2-fiók beállítása, a képek címe a `lib/gallery-url.ts` fájlban, az írásos megerősítés a hozzájárulásokról, az adatvédelmi oldal kiegészítése.

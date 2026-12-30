@@ -6,6 +6,7 @@
 !/components
 !/data
 !/lib
+!/scripts
 !/*.ts
 !/postcss.config.mjs
 !/package.json

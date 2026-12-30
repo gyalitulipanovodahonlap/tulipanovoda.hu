@@ -1,4 +1,4 @@
-import { linkType, type SiteDocument } from '@/data/documents-data'
+import { linkLabel, type SiteDocument } from '@/data/documents-data'
 import { contact } from '@/data/home-data'
 import SiteLink from '@/components/ui/site-link'
 
@@ -19,7 +19,7 @@ export default function DocumentList({ items }: { items: SiteDocument[] }) {
                         <SiteLink key={link.href} href={link.href} className={`group ${row}`}>
                             <DocumentName {...link} />
                             <span className='flex-none rounded-lg bg-ink px-3 py-1.5 text-sm font-bold text-white'>
-                                {linkType(link.href)}
+                                {linkLabel(link.href)}
                             </span>
                         </SiteLink>
                     )

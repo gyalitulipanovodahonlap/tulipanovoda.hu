@@ -82,7 +82,7 @@ export function isFile(href: string) {
     return href.startsWith('/dokumentumok/')
 }
 
-/** "PDF", "DOCX"… for a file, "Oldal" for a page of the site. */
-export function linkType(href: string) {
-    return isFile(href) ? href.split('.').pop()!.toUpperCase() : 'Oldal'
+/** "Letöltés" for a file, "Oldal" for a page of the site. */
+export function linkLabel(href: string) {
+    return isFile(href) ? 'Letöltés' : 'Oldal'
 }

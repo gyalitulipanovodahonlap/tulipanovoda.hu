@@ -9,91 +9,136 @@ export const metadata = pageMetadata(
 export default function Page() {
     return (
         <ArticlePage>
-            <p>Mi is iskolába készülünk! Ezen az oldalon az iskolaérettség kritériumait foglaljuk össze.</p>
-            <h2>Testi fejlettség</h2>
+            <h1 className='mb-4 text-[clamp(30px,3.2vw,50px)] leading-[1.1] text-balance text-brand'>Iskolaérettség</h1>
+            <h2>MI IS ISKOLÁBA KÉSZÜLÜNK</h2>
+            <img
+                src='/images/iskolaerettseg/iskolaba_1.png'
+                alt='Gyerekek egy nagy földgömb körül festenek és ragasztanak'
+                width='887'
+                height='877'
+                className='mx-auto my-8 block h-auto max-w-full'
+            />
+            <h2>Az iskolaérettség kritériumai</h2>
+            <img
+                src='/images/iskolaerettseg/iskolaba_2.png'
+                alt='Hátizsákos iskolások ABC-s építőkockákon'
+                width='535'
+                height='368'
+                loading='lazy'
+                className='mx-auto my-8 block h-auto max-w-full'
+            />
+            <h2>Testi adottságok, testi fejlettség:</h2>
             <p>
-                Az iskolakezdéshez megfelelő testi fejlettség kell, hogy a gyerek gond nélkül megbirkózzon a megnövekedett fizikai
-                és mentális kihívásokkal.
+                A gyermeknek megfelelő testi fejlettséggel kell rendelkezni az iskolakezdéshez azért, hogy az iskolában
+                tapasztalható megnövekedett fizikai és mentális kihívásokkal gond nélkül szembe tudjon nézni.
             </p>
-            <h2>Jól működő érzékszervek</h2>
+            <h2>Jól működő érzékszervek:</h2>
             <p>
-                A jól működő érzékszervek alapvetően fontosak ahhoz, hogy a gyerek a korának megfelelően fejlődjön. Az olvasás és
-                az írás megtanulásához különösen fontos a jó látás és hallás.
+                A megfelelően működő érzékszervek alapvető fontosságúak ahhoz, hogy a gyermek a korának megfelelően tudjon
+                fejlődni. Az iskolában az olvasás és írás megtanulásához alapvető fontosságú, hogy a látásunk és a hallásunk jól
+                működjön. Sok esetben tapasztalható, hogy egy-egy viselkedési vagy tanulási nehézségekkel küzdő gyermeknél egy
+                szemészeti, vagy egy hallásával kapcsolatos probléma áll a háttérben. EZÉRT NAGYON FONTOSAK A FOLYAMATOS ÉS
+                RENDSZERES SZŰRŐVIZSGÁLATOK. Ha már egy kis gyanújel is felmerül a szülőben, hogy valami problémát okoz a
+                gyermekének, azonnal érdemes a gyermeket kivizsgálni.
             </p>
-            <p>
-                A viselkedési vagy tanulási nehézségek hátterében sokszor szemészeti vagy hallásprobléma áll.{' '}
-                <strong>Ezért nagyon fontosak a folyamatos és rendszeres szűrővizsgálatok.</strong> Ha a szülőben akár csak a
-                gyanú is felmerül, hogy valami gondot okoz a gyermekének, érdemes azonnal kivizsgáltatni.
-            </p>
+            <img
+                src='/images/iskolaerettseg/iskolaba_3.png'
+                alt='Két gyerek egy repülő könyvön'
+                width='397'
+                height='264'
+                loading='lazy'
+                className='mx-auto my-8 block h-auto max-w-full'
+            />
             <h3>Gestalt látás</h3>
             <p>
-                Az olvasáshoz feltétlenül szükséges képesség: ettől függ, hogy a gyerek egészként tudja-e értelmezni a részeket.
-                Ha később nehezen megy az összeolvasás, és a gyerek nehezen olvassa ki a szavakat, akár ez is okozhatja.
+                Az olvasáshoz feltétlenül szükséges képesség, ettől függ, hogy a gyermek képes-e a részeket egészként értelmezni.
+                A későbbiekben, ha összeolvasási nehézséget tapasztalunk és a gyermek nehezen olvassa ki a szavakat, a problémát
+                akár ez is okozhatja.
             </p>
             <h3>Alak-háttér megkülönböztetés</h3>
             <p>
-                Ez a képesség segít kiszűrni a sok információból azt, ami a gyereknek fontos. A hiánya okozhatja, hogy a gyerek
-                nem tud koncentrálni, szétszórt, és minden eltereli a figyelmét.
+                Ahhoz, hogy a gyermek az információk tengeréből a számára fontos pontokat ki tudja szűrni, az alak háttér
+                megkülönböztetésének képessége szükséges. Ennek hiánya okozhatja azt, hogy a gyermek nem tud koncentrálni, hogy
+                figyelme szétszórt, minden eltereli a gondolatait.
             </p>
-            <h3>Szín-, forma- és alakállandóság</h3>
+            <h3>Szín, forma, alak állandóság</h3>
             <p>
-                Az olvasáshoz és a betűfelismeréshez szükséges képesség. Segítségével a gyerek felismeri az azonosságot, ami a
-                betűk megtanulásához nélkülözhetetlen. Így a szövegkörnyezetben is azonosítani tudja a betűket, és folyékonyan
-                olvas.
-            </p>
-            <p>
-                Ha ez a képesség fejletlen, a gyerek nem tudja megkülönböztetni a kis- és nagybetűket, nem tudja a nyomtatott
-                szavakat írottra átírni, téveszti a betűket, vagy nem tud helyesen írni.
+                Olvasáshoz és betűfelismeréshez szükséges képesség. Fejletlensége okozza, hogy a gyermek nem tudja
+                megkülönböztetni a kis és a nagybetűket, nem tud nyomtatott írásról írottra átfordítani szavakat, betűtévesztő
+                lesz, vagy nem tud helyesen írni. Nélkülözhetetlen ahhoz, hogy a gyermek felismerje az azonosságot, mely a betűk
+                megtanulásához szükséges. Ez teszi lehetővé, hogy a szövegkörnyezetből be tudja azonosítani a különböző betűket,
+                ezáltal folyékonyan olvasson.
             </p>
             <h3>Auditív figyelem</h3>
             <p>
-                Ha a hallás rendben van, a gyerek el tudja különíteni az egyes hangokat, és megfelelő lesz a beszédészlelése. Így
-                megérti és fel tudja dolgozni azt a sok információt, amelyet egész nap hall.
+                Ha a hallás rendben van, a gyermek képes az egyes hangokat elkülöníteni, beszédészlelése megfelelő lesz, ezáltal
+                megérti és kódolni tudja a hallott információkat, melyek egész nap érik őt.
             </p>
             <h3>Analizálás-szintetizálás</h3>
             <p>
-                Az olvasás és az írás megtanulásának előfeltétele. Azt jelenti, hogy a gyerek hangokra tudja bontani a szavakat,
-                majd a hangokból új szavakat tud alkotni. Ennek hiányában nehézkes lehet az olvasás és hibás az írás.
+                Előfeltétele az olvasás és írás megtanulásának. Azt jelenti, képes-e a gyermek a szavakat hangokra bontva, majd
+                hangokból új szavakat alkotni. Ennek hiányában fennállhat a nehézkes olvasás és a helytelen írás.
             </p>
+            <img
+                src='/images/iskolaerettseg/iskolaba_4.png'
+                alt='Két gyerek egy ceruza alakú autóban'
+                width='327'
+                height='254'
+                loading='lazy'
+                className='mx-auto my-8 block h-auto max-w-full'
+            />
             <h2>Finommozgások és nagymozgások</h2>
             <p>
-                A mozgás legalább olyan fontos az iskolaérettséghez, mint az érzékszervek jó működése, ha nem fontosabb. Lényeges,
-                hogy az elemi mozgásminták (nagymozgások) összerendezettek legyenek, a gyerek mozdulatai pedig folyamatosak, előre
-                tervezettek és jól kivitelezettek.
+                A mozgás legalább olyan fontos az iskolaérettség szempontjából, ha nem fontosabb, mint az érzékszervek egészséges
+                és jó működése. Fontos az elemi mozgásminták (nagymozgások) összerendezettsége, a mozgáskoordináció, hogy a
+                gyermek mozdulatai folyamatosak, előre tervezettek, és jól kivitelezettek legyenek.
             </p>
             <p>
-                A jó iskolai teljesítményhez a finommozgások is kellenek. A vállövnek, a könyöknek, a csuklónak és az ujjaknak
-                mozgékonynak és egymástól függetlennek kell lenniük, a szem-kéz koordinációnak pedig jól kell működnie.
+                A finommozgások megléte és praktikus használata szintén fontos feltétel az iskolában való jó teljesítőképességhez.
+                A vállövnek, a könyököknek, a csuklóknak, ujjaknak mozgékonynak, függetlennek kell lenniük. A szem-kéz
+                koordinációnak jól kell működnie.
             </p>
             <p>
-                A keresztcsatornák segítségével tudja a gyerek egymástól függetlenül mozgatni a végtagjait. Ha ez a függetlenedés
-                nem történik meg, nem csak a kezével ír, hanem az egész testét bevonja a mozdulatba. Az idegrendszere ilyenkor a
-                szükségesnél többször annyit dolgozik, és ez nap mint nap terheli.
+                Fontos a keresztcsatornák szerepe is, hiszen a gyermek ezek segítségével tudja egymástól függetlenül mozgatni a
+                végtagjait. Ha nem történik meg a függetlenedés, a gyermek nem fog tudni csak a „kezével” írni, bele fogja vinni
+                az egész testét az írás mozdulatába, az idegrendszere fölöslegesen többször annyit fog dolgozni, mint az valójában
+                tenné, ezzel terhelve a gyermeket nap, mint nap.
             </p>
             <h2>Téri tájékozódás és dominancia</h2>
             <p>
-                Az olvasás és az írás megtanulásának elengedhetetlen feltétele, hogy a gyerek síkban és térben is felismerje az
-                irányokat. Fontos, hogy ismerje a sorrend fogalmát, és az irányok ismeretében bármikor gyorsan irányt tudjon
-                váltani.
+                A térirányok felismerése síkban és térben elengedhetetlen feltétele az olvasás és az írás megtanulásának. Fontos a
+                sorrend, mind fogalom megismerésében, illetve abban hogy az irányok ismeretével bármikor képes legyen gyors és
+                hirtelen irányváltoztatásokra.
             </p>
             <p>
-                Az iskolába lépő gyereknél már fontos a kialakult kezesség (jobb vagy bal). Ha a dominancia nem alakul ki, annak
-                súlyos következményei lehetnek: beszédzavar, gyenge beszédhallás, valamint olvasási, számolási és írási
-                nehézségek.
+                Fontos hogy az iskolába kerülő gyermeknél már kialakult kezességről beszélhessünk (jobb vagy bal kezes). A
+                dominancia ki nem alakulása súlyos következményekhez vezethet. Beszédzavarokhoz, gyenge beszédhalláshoz, olvasási,
+                számolási, írási nehézségekhez.
             </p>
             <h2>Beszéd</h2>
             <p>
-                A beszéd a legfontosabb kommunikációs eszközünk. Iskolakezdésre minden gyereknek kifejezően, összefüggően és
-                nyelvtanilag helyesen kell beszélnie. Fontos az is, hogy párbeszédet tudjon folytatni másokkal, és több összefüggő
-                mondatban tudjon mesélni egy képről.
+                A beszéd a legfontosabb kommunikációs eszközünk, így iskolakezdésre minden gyermeknek kifejezően, összefüggően, és
+                grammatikailag helyesen kell beszélnie. A szabad beszéd mellett fontos hogy párbeszédet tudjon folytatni másokkal,
+                illetve az is hogy több összefüggő mondatban egy látott képről mesélni tudjon.
             </p>
             <h2>Feladattudat, kudarctűrés</h2>
             <p>
-                A nagycsoport végére minden gyerekben kialakul a feladattudat. Tudja, hogy az óvodában, otthon és a nagyszülőknél
-                is vannak feladatai, amelyeket neki kell elvégeznie. Ez azért nagyon fontos, mert az iskolában egyik
-                feladathelyzetből a másikba kerül, és állandóan teljesítenie kell.
+                A nagycsoport végére minden gyermekben kialakul a feladattudat, ami azt jelenti, tudja, hogy az óvodában, otthon
+                vagy a nagyszülőknél is elvárnak tőle bizonyos dolgokat, ami az ő feladata, neki kell elvégeznie. Ez nagyon
+                fontos, hisz az iskolában feladathelyzetből feladathelyzetbe kerül, ahol állandóan teljesítenie kell.
             </p>
-            <p>Sok sikert kívánunk minden gyereknek és szülőnek az iskolakezdéshez!</p>
+            <p>
+                <strong>
+                    <em>Sok sikert kívánunk minden gyermeknek és szülőnek az iskolakezdéshez!</em>
+                </strong>
+            </p>
+            <p>Játék ötletek:</p>
+            <p>
+                <a href='http://www.kolyokoldal.lapunk.hu/'>www.kolyokoldal.lapunk.hu</a>
+            </p>
+            <p>
+                <a href='http://www.jatsszunk-egyutt.hu/'>www.jatsszunk-egyutt.hu</a>
+            </p>
         </ArticlePage>
     )
 }

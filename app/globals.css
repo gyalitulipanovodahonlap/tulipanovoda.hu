@@ -110,6 +110,11 @@
     .page-panel {
         @apply flex h-full w-full max-w-[680px] overflow-hidden rounded-[20px] bg-white min-[1101px]:w-1/2 min-[1101px]:max-w-[860px];
     }
+    @media screen {
+        .page-panel.page-panel-wide {
+            @apply w-full max-w-[1240px];
+        }
+    }
     .page-scroll {
         @apply @container my-3 mr-1.5 min-w-0 flex-1 overflow-y-auto px-5 py-3 min-[601px]:px-8 min-[601px]:py-5;
         scroll-timeline: --page-scroll block;
